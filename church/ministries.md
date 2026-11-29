@@ -12,14 +12,16 @@ contact role, status. Leader names: see facts.md (approved
   - Youth class — taught by the youth leader
 - Youth: youth leader John Marshall teaches the youth Sunday school
   class; youth have their own Sunday evening service and Wednesday
-  Bible study — confirmed (Kevin, 2026-11-06). Times (same as the
-  church's 6:00 PM / 7:00 PM?): unknown
+  Bible study — confirmed (Kevin, 2026-11-06), at the church's 6:00 PM
+  and 7:00 PM times — confirmed (Kevin, 2026-11-25)
 - Men's: men's Sunday school class (above); Bible study every other
-  Monday — confirmed (Kevin, 2026-11-06). Time, place, which Mondays:
-  unknown
+  Monday — confirmed (Kevin, 2026-11-06). Usually 6:30 PM; dates
+  shift with season and events, so the calendar is the source —
+  confirmed (Kevin, 2026-11-25). Place: unknown
 - Women's: women's Sunday school class (above); Bible study every
-  other Monday — confirmed (Kevin, 2026-11-06). Time, place, which
-  Mondays, same week as men's: unknown
+  other Monday — confirmed (Kevin, 2026-11-06). Same answer as men's:
+  usually 6:30 PM, dates on the calendar (Kevin, 2026-11-25). Place:
+  unknown
 - Children: nursery (infants; up to 4) during Sunday school and 11:00
   — confirmed (Kevin, 2026-11-06). Children's church, school age,
   during 11:00 — confirmed (Kevin, 2026-11-08). Both led by Melody Cook

@@ -98,3 +98,12 @@ is kept (never this repo) · files it fed.
   original kept in the chat only, not committed — fed media.md, app Buy
   tab and Task 6 Part 0. Camera specs from retailer search listings
   (unverified for this model).
+
+## 2026-11-28
+- Street number is 18670, not 18650; no church phone; mailing address
+  PO Box 585, Poteau, OK 74953 — Kevin, in chat — fed facts.md,
+  docs/_data/church.yml, Contact and Give pages.
+- Tracker answers saved 2026-11-25: Monday Bible studies usually 6:30
+  PM every other Monday, shifting with season (see calendar); youth
+  times same as church's; events kept in the calendar — Kevin, via the
+  tracker — fed ministries.md, docs/_data/ministries.yml.

@@ -5,8 +5,8 @@ Blocked items name who and since when. Done items are cleared when
 their phase closes.
 
 ## Phase 1 — Content gathering
-- [doing] Fill facts.md — remaining: year founded; mailing address if
-  different (affiliation done 2026-11-06) — Kevin (a deacon is also
+- [doing] Fill facts.md — remaining: year founded; who checks are
+  made out to (mailing address PO Box 585 done 2026-11-28) — Kevin (a deacon is also
   gathering info)
 - [done] Church email doublebranchbaptist@gmail.com on Contact page —
   Kevin set up, 2026-10-21
@@ -15,8 +15,9 @@ their phase closes.
   (2026-10-22); Kevin as backup. Feeds beliefs.md and possibly ministries/leadership
   structure. Original stays outside the repo; distil only.
 - [doing] List ministries + recurring events with times and contact role
-  — Sunday school classes recorded 2026-11-06. Remaining: times for
-  Monday and youth meetings; events — Kevin
+  — Monday (usually 6:30 PM, calendar) and youth (6/7 PM) times done
+  2026-11-28; events live in the calendar. Remaining: Golden Days
+  meeting time and leader — Kevin
 - [todo] Pastor bio + photo, with permission to publish — Kevin → pastor
 - [todo] **Building photos** (agreed 2026-10-19): road sign, front of
   building, entrance, empty sanctuary. No people. Exterior in the first
@@ -30,9 +31,8 @@ their phase closes.
   pastor, each deacon, each ministry leader — 1–2 sentences, each
   person's OK; photos optional, under the photo policy — Kevin
 - [done] Exact map pin; Directions links use it — Claude, 2026-10-19
-- [todo] **Confirm the street number** (18650 or 18670 Old Highway 112)
-  before launch, e.g. from the church's mail or a utility bill — Kevin,
-  or the deacon if Kevin doesn't get to it first
+- [done] Street number 18670 Old Highway 112 on the site — Kevin,
+  2026-11-28
 - [doing] Remaining visitor answers: nursery done (2026-11-06).
   Children's church: "school age" for now; exact ages later — Kevin
 - [done] "What to expect" copy on Plan a Visit from Kevin's answers —

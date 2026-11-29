@@ -7,11 +7,9 @@ site.
 ## Identity
 - Name: Double Branch Baptist Church — confirmed (Kevin, 2026-10-19)
 - City: Poteau, Oklahoma — confirmed (Kevin, 2026-10-19)
-- Street address: 18650 Old Highway 112, Poteau, OK 74953 —
-  unconfirmed (Kevin, 2026-10-19: "may have given wrong address"; was
-  18670). On the preview at Kevin's request to test the map pin;
-  confirm the number before launch. Earlier tries: 18670 County Road
-  E1340 (didn't populate properly), 18670 Old Highway 112
+- Street address: 18670 Old Highway 112, Poteau, OK 74953 —
+  confirmed (Kevin, 2026-11-28: "18670 not 18650"). Earlier tries:
+  18670 County Road E1340 (didn't populate properly), 18650 (wrong)
 - Map pin: 35.073058, -94.588978 — confirmed (Kevin, 2026-10-19).
   Google misplaces the address (18670: far down the road; 18650: the
   house next door), so the site's Directions links use this pin
@@ -44,11 +42,13 @@ site.
   confirmed (Kevin, 2026-11-08); exact ages to refine later
 
 ## Contact
-- Church phone: none (Kevin, 2026-10-19)
+- Church phone: none — confirmed (Kevin, 2026-10-19; again 2026-11-28)
 - Church email: doublebranchbaptist@gmail.com — confirmed (Kevin,
   2026-10-21; set up by Kevin). Login held by church leaders; Kevin
   doesn't have it yet (Kevin, 2026-10-22)
-- Mailing address (if different): unknown
+- Mailing address: PO Box 585, Poteau, OK 74953 — confirmed (Kevin,
+  2026-11-28). Payee name for checks: unconfirmed (site assumes the
+  church name, flagged [TBD])
 
 ## People (public-approved only)
 Leaders' names approved for publication — per Kevin, leadership

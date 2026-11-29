@@ -7,13 +7,13 @@
   when: Sundays, during Sunday school and the 11:00 AM service
   details: A nursery with a room for infants and a room for children up to 4 years old, and children's church for school-age kids during the 11:00 service.
 - name: Youth
-  when: Sunday school at 10:00 AM, a youth service on Sunday evenings, and Bible study on Wednesdays
+  when: Sunday school at 10:00 AM, a youth service Sundays at 6:00 PM, and Bible study Wednesdays at 7:00 PM
   details: Led by our youth leader, who also teaches the youth Sunday school class.
 - name: Men
-  when: Sunday school at 10:00 AM, and Bible study every other Monday
+  when: Sunday school at 10:00 AM, and Bible study usually every other Monday at 6:30 PM (dates on the Events calendar)
   details:
 - name: Women
-  when: Sunday school at 10:00 AM, and Bible study every other Monday
+  when: Sunday school at 10:00 AM, and Bible study usually every other Monday at 6:30 PM (dates on the Events calendar)
   details:
 - name: Golden Days
   when:

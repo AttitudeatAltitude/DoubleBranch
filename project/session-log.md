@@ -324,3 +324,15 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   static IP) — discovery crosses, video doesn't. Told Kevin: ipconfig vs
   camera OSD network menu, set camera DHCP or same-subnet static, ping,
   then web page/NDI. App not changed (Kevin asked).
+
+## 2026-11-28 — Address and mailing address
+- Kevin: street number 18670 (not 18650); no phone; PO Box 585,
+  Poteau, OK 74953. Site: church.yml street + maps_url, new `mailing`
+  field shown on Contact (plus "no church phone, email is best") and
+  Give ("By mail"; payee still [TBD]). Directions still use the pin.
+- Synced 3 tracker answers from Nov 25 (Monday 6:30 PM usually, youth
+  same times, events in calendar) into ministries.md and the
+  Events & Ministries page. Jekyll 3.10.0 build checked.
+- Suggestion: Google Business Profile — address now settled, so it's
+  unblocked; verification postcard goes to the PO Box or street
+  address (Google decides), ~20 min + waiting for the card.
