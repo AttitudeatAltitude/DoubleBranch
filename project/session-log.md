@@ -344,3 +344,6 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   photo exists on church computer — Kevin to send.
 - Kevin agreed to the Google Business Profile: backlog Phase 3, start
   now; decisions-log entry; tracker item moved from idea to todo.
+- Kevin: PC audio not through L-20 speakers. Claude guessed ch 19/20
+  (wrong); Kevin found it: ch 17/18 on USB 1-2. Recorded in media.md
+  with the loop warning.

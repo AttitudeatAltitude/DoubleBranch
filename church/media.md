@@ -69,6 +69,9 @@ STATE — budget 600 words.
 - App progress (2026-11-28): Tasks 1, 2, 4 Pass; L-20 shows as "ZOOM
   L-20 Audio"; Task 3 done to B5 (title/auto-start not ticked); Task 5
   at s5. Choppy stream sound: seems fixed (Kevin, 2026-11-28).
+- Computer playback reaches the board on channel 17/18 set to USB 1-2
+  (Kevin, 2026-11-28). Keep 17/18 down while streaming, or OBS
+  monitoring off, to avoid a feedback loop.
 - OBS streams via its connected YouTube account, not a stream key
   (Kevin, 2026-11-28).
 - Camera NDI: still black in OBS (Kevin, 2026-11-28); USB picture
