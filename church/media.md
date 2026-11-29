@@ -2,19 +2,14 @@
 
 STATE — budget 600 words.
 
-## Current setup (Kevin, 2026-10-19)
-- Sermons broadcast live to the church Facebook group, which is
-  private (Kevin, 2026-10-20) — visitors can't see it.
-- Captured on a member's personal phone. Audio source (phone mic vs.
-  soundboard feed), mounting, and who runs it: unknown.
-- Archive: whatever Facebook retains; no separate archive.
+## Before this project (Kevin, 2026-10-19)
+- Sermons went live to the private Facebook group from a member's
+  phone; no archive.
 
 ## Direction
 - YouTube channel @DoubleBranchBaptist created, no videos yet (Kevin,
   2026-11-08).
-- **Audio-only first** — agreed (Kevin, 2026-10-19) and done: sermon
-  audio on a still image uploaded to YouTube two weeks in a row as of
-  2026-11-15 (Kevin). Live video is the next step.
+- Audio-only uploads to YouTube running since 2026-11-08 (Kevin).
 - Budget: Kevin expects leadership to approve up to $1,000 for all
   live-stream equipment, hoping ≤$500 for the camera — unconfirmed
   (Kevin, 2026-11-15; was "none", 2026-10-19). Still lead with a $0
@@ -36,7 +31,6 @@ STATE — budget 600 words.
   to confirm).
 - Board and live stream run weekly by the sound booth operator
   (Kevin, 2026-11-15).
-- Still needed later for video: room size, lighting, upload speed.
 
 ## Live-stream plan (Kevin, 2026-11-15)
 - Goal: stream services live to YouTube instead of uploading
@@ -70,7 +64,7 @@ STATE — budget 600 words.
   L-20 Audio"; Task 3 done to B5 (title/auto-start not ticked); Task 5
   at s5. Choppy stream sound: seems fixed (Kevin, 2026-11-28).
 - Computer playback reaches the board on channel 17/18 set to USB 1-2
-  (Kevin, 2026-11-28). Keep 17/18 down while streaming, or OBS
+  (Kevin, 2026-11-29). Keep 17/18 down while streaming, or OBS
   monitoring off, to avoid a feedback loop.
 - OBS streams via its connected YouTube account, not a stream key
   (Kevin, 2026-11-28).
