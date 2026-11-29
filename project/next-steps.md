@@ -16,7 +16,8 @@ of phase (Kevin's priority, 2026-11-15).
    5 weeks; Kevin reminding them), year founded, OK to publish the
    Golden Days leader's name.
 5. **More building photos** — bright overcast works.
-6. **D3 giving** — EIN and church bank account first.
+6. **Google Business Profile** — create and request verification now.
+7. **D3 giving** — EIN and church bank account first.
 
 Leadership list: D8 live-stream budget + framing; D3 giving (EIN,
 bank account); OK Golden Days leader's name; bylaws/mission copy; CCLI licence

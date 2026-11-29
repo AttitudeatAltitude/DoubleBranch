@@ -136,3 +136,10 @@ explicit dated note.
   address is the permanent one. Pay with the church card so renewal
   doesn't lapse on a personal card. Church card use is on the
   leadership list. Reopen if: leadership won't fund it.
+
+## 2026-11-28 — Google Business Profile: go
+- Decided by Kevin. Moved from Proposed to Phase 3 backlog, started
+  ahead of launch because verification takes days. Why: free; the main
+  way people find a church on Search/Maps; fixes Google's misplaced
+  address pin. Needs the church Gmail login (held by leaders). Reopen
+  if leadership objects to a public listing.

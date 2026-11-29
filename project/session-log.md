@@ -342,3 +342,5 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   to YouTube account. Give page now has no [TBD] except online.
   Drafted a leader-blurb request text for Kevin (chat only). Building
   photo exists on church computer — Kevin to send.
+- Kevin agreed to the Google Business Profile: backlog Phase 3, start
+  now; decisions-log entry; tracker item moved from idea to todo.

@@ -66,6 +66,12 @@ their phase closes.
   leadership approval — Claude
 - [todo] **Buy DoubleBranchBaptist.org**: church card, auto-renew,
   lock, 2FA, church Gmail — Kevin
+- [todo] **Google Business Profile** (Kevin agreed 2026-11-28; start
+  now, verification takes days): free, shows in Search and Maps, lets
+  us fix Google's misplaced pin. Create under the church Gmail at
+  business.google.com, 18670 Old Highway 112, pin 35.073058,
+  -94.588978, service times; verify by Google's chosen method
+  (postcard/video). Add website URL at launch — Kevin
 - [todo] Connect domain at launch (steps: session-log 2026-11-17) —
   Kevin / Claude
 - [todo] Link site from Facebook page — whoever runs it
@@ -95,10 +101,6 @@ their phase closes.
   15 minutes. Helps Google show the address and times directly in
   search results. Pairs with the Google Business Profile item.
   (Claude, 2026-10-19)
-- **Google Business Profile** — free; it's what shows when someone
-  searches "Baptist church Poteau" or opens Maps. Arguably more visitors
-  will find the church through it than through the site itself. Needs
-  someone to verify the church address. (Claude, 2026-10-19)
 - **Simple shared "events inbox"** — one person/channel (e.g. a church
   email or text thread) where ministry leaders send event updates, so
   events.md doesn't depend on Kevin hearing about things. (Claude,
