@@ -26,4 +26,7 @@ contact role, status. Leader names: see facts.md (approved
   — confirmed (Kevin, 2026-11-06). Children's church, school age,
   during 11:00 — confirmed (Kevin, 2026-11-08). Both led by Melody Cook
 - Golden Days: seniors ministry, own events calendar — confirmed
-  (Kevin, 2026-11-08). When it meets: unknown. Leader: TBD (Kevin)
+  (Kevin, 2026-11-08). Meets only for scheduled events, no regular
+  time — confirmed (Kevin, 2026-11-28). Leader: named by Kevin
+  2026-11-28; not on the Nov 8 approved-names list, so name kept out
+  of the repo until approved

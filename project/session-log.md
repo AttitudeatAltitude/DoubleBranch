@@ -336,3 +336,9 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - Suggestion: Google Business Profile — address now settled, so it's
   unblocked; verification postcard goes to the PO Box or street
   address (Google decides), ~20 min + waiting for the card.
+- Later: Kevin gave payee (the church), in-person giving (plates during
+  worship singing), Golden Days (events only; leader named — kept out
+  of repo pending publish OK), stream sound fixed / NDI not, OBS linked
+  to YouTube account. Give page now has no [TBD] except online.
+  Drafted a leader-blurb request text for Kevin (chat only). Building
+  photo exists on church computer — Kevin to send.

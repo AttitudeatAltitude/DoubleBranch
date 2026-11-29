@@ -47,8 +47,8 @@ site.
   2026-10-21; set up by Kevin). Login held by church leaders; Kevin
   doesn't have it yet (Kevin, 2026-10-22)
 - Mailing address: PO Box 585, Poteau, OK 74953 — confirmed (Kevin,
-  2026-11-28). Payee name for checks: unconfirmed (site assumes the
-  church name, flagged [TBD])
+  2026-11-28). Checks payable to Double Branch Baptist Church —
+  confirmed (Kevin, 2026-11-28)
 
 ## People (public-approved only)
 Leaders' names approved for publication — per Kevin, leadership
@@ -73,3 +73,5 @@ approved at the Nov 8 meeting (approvals-log.md). Spelling as Kevin gave it.
   First upload: the 2026-11-08 sermon (Kevin, same day)
 - Website: none (this project)
 - Online giving: none
+- Giving in person: offering plates passed during the worship singing
+  — confirmed (Kevin, 2026-11-28)

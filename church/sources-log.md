@@ -107,3 +107,9 @@ is kept (never this repo) · files it fed.
   PM every other Monday, shifting with season (see calendar); youth
   times same as church's; events kept in the calendar — Kevin, via the
   tracker — fed ministries.md, docs/_data/ministries.yml.
+- Checks payable to the church; in-person giving by plates during the
+  worship singing; Golden Days meets for scheduled events only, leader
+  named (name not committed, not yet approved); stream sound seems
+  fixed, NDI still black, OBS streams via linked YouTube account — Kevin,
+  in chat — fed facts.md, ministries.md, media.md, Give and Events &
+  Ministries pages.

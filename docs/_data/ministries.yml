@@ -16,5 +16,5 @@
   when: Sunday school at 10:00 AM, and Bible study usually every other Monday at 6:30 PM (dates on the Events calendar)
   details:
 - name: Golden Days
-  when:
+  when: Scheduled events, listed on the Golden Days calendar on the Events page
   details: Our ministry for seniors.

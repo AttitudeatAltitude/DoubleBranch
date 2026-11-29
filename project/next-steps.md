@@ -8,15 +8,16 @@ of phase (Kevin's priority, 2026-11-15).
 
 1. **Domain**: DoubleBranchBaptist.org — bought? (reminder was Nov 22).
    Connect at launch, not before.
-2. **Live stream**: fix choppy USB audio (app Fix tab Part 0) and the
-   camera's NDI black screen (subnet check); then D8 and Task 5.
-3. **Leader blurbs** — Kevin asks each leader; Claude adds to About.
+2. **Live stream**: sound fixed; camera NDI still black — compare PC
+   ipconfig with the camera's network menu (subnet); then D8, Task 5.
+3. **Leader blurbs** — Kevin sends the ask this week; Claude adds
+   replies to About. Building photo from the church computer → Claude.
 4. **Still-needed facts**: bylaws/mission (a deacon, since Oct 22 —
-   5 weeks, raise it), year founded, who checks are made out to,
-   Golden Days time and leader, how to give in person.
-5. **Building photos** — fall window has passed; bright overcast works.
+   5 weeks; Kevin reminding them), year founded, OK to publish the
+   Golden Days leader's name.
+5. **More building photos** — bright overcast works.
 6. **D3 giving** — EIN and church bank account first.
 
 Leadership list: D8 live-stream budget + framing; D3 giving (EIN,
-bank account); check payee name; bylaws/mission copy; CCLI licence
+bank account); OK Golden Days leader's name; bylaws/mission copy; CCLI licence
 held?

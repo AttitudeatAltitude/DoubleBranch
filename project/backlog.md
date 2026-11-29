@@ -5,29 +5,30 @@ Blocked items name who and since when. Done items are cleared when
 their phase closes.
 
 ## Phase 1 — Content gathering
-- [doing] Fill facts.md — remaining: year founded; who checks are
-  made out to (mailing address PO Box 585 done 2026-11-28) — Kevin (a deacon is also
+- [doing] Fill facts.md — remaining: year founded (mailing, payee,
+  in-person giving done 2026-11-28) — Kevin (a deacon is also
   gathering info)
 - [done] Church email doublebranchbaptist@gmail.com on Contact page —
   Kevin set up, 2026-10-21
 - [doing] **Get a copy of the church bylaws and the church's mission
   statement** (photo or scan is fine) — a deacon is gathering both
-  (2026-10-22); Kevin as backup. Feeds beliefs.md and possibly ministries/leadership
+  (2026-10-22); Kevin to remind them (2026-11-28). Feeds beliefs.md and possibly ministries/leadership
   structure. Original stays outside the repo; distil only.
 - [doing] List ministries + recurring events with times and contact role
   — Monday (usually 6:30 PM, calendar) and youth (6/7 PM) times done
-  2026-11-28; events live in the calendar. Remaining: Golden Days
-  meeting time and leader — Kevin
+  2026-11-28; events live in the calendar. Golden Days: events only
+  (2026-11-28); leader's name awaits publish OK — Kevin
 - [todo] Pastor bio + photo, with permission to publish — Kevin → pastor
 - [todo] **Building photos** (agreed 2026-10-19): road sign, front of
   building, entrance, empty sanctuary. No people. Exterior in the first
   or last ~2 hours of sun, with the sun behind the photographer; bright
   overcast also works; avoid midday. Sanctuary mid-morning, lights on.
-  Fall color now (late Oct–early Nov) is a good window — Kevin / a
-  member
+  One good building photo is on the church computer (2026-11-28):
+  Kevin to send it; Claude sizes it for docs/assets — Kevin / a member
 - [done] Leader names on About, incl. deacons — leadership approved
   Nov 8 (per Kevin)
-- [todo] Leader blurbs for About (leadership OK'd asking, Nov 8):
+- [doing] Leader blurbs for About (leadership OK'd asking, Nov 8;
+  Kevin sending the ask week of 2026-11-29):
   pastor, each deacon, each ministry leader — 1–2 sentences, each
   person's OK; photos optional, under the photo policy — Kevin
 - [done] Exact map pin; Directions links use it — Claude, 2026-10-19
@@ -102,12 +103,7 @@ their phase closes.
   email or text thread) where ministry leaders send event updates, so
   events.md doesn't depend on Kevin hearing about things. (Claude,
   2026-10-19)
-- **Live stream to YouTube** — stream services live from the board PC
-  with OBS Studio (free) and the L-20 over USB; camera later (4K NDI
-  PTZ under consideration; ≤$1,000 total, ≤$500 camera hoped, D8);
-  run by the sound booth operator. Costed list: about $500–$725
-  (Claude Doc, 2026-11-15; link in church/media.md). First steps, ~1 hour, $0:
-  run an upload speed test at the church during a service; enable
-  live streaming on the YouTube channel (first-time enable can take
-  ~24 hours); one private test stream, audio only. Then the camera
-  decision. (Kevin, 2026-11-15)
+- **Live stream to YouTube** — now underway (Kevin's priority,
+  runs ahead of phase): OBS on the board PC, L-20 over USB, iuZee NDI
+  camera bought; sound fixed, NDI not yet. Detail in church/media.md;
+  D8 budget open. (Kevin, 2026-11-15)
