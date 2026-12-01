@@ -28,7 +28,7 @@ their phase closes.
 - [done] Leader names on About, incl. deacons — leadership approved
   Nov 8 (per Kevin)
 - [doing] Leader blurbs for About (leadership OK'd asking, Nov 8;
-  ask sent; Lemings on site 2026-12-01):
+  ask sent; Lemings, Johnny Baker on site 2026-12-01):
   pastor, each deacon, each ministry leader — 1–2 sentences, each
   person's OK; photos optional, under the photo policy — Kevin
 - [done] Exact map pin; Directions links use it — Claude, 2026-10-19

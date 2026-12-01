@@ -118,3 +118,7 @@ is kept (never this repo) · files it fed.
 - Curt and Noveta Leming blurb + photo (IMG_3816.jpeg) — Kevin, in
   chat; original kept in the chat only, not committed — fed facts.md,
   docs/about.html; web crop in docs/assets/img/leming.jpg.
+
+- Johnny Baker bio + headshot (Picture.jpeg) — Kevin, in chat;
+  original kept in the chat only — fed facts.md, docs/about.html,
+  docs/assets/img/baker.jpg. Family names in the bio not committed.

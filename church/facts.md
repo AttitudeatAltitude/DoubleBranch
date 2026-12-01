@@ -54,7 +54,8 @@ site.
 Leaders' names approved for publication — per Kevin, leadership
 approved at the Nov 8 meeting (approvals-log.md). Spelling as Kevin gave it.
 - Pastor: Travis Cook. Bio/photo: need his OK
-- Deacons: Danny Bosco, Johnny Baker
+- Deacons: Danny Bosco, Johnny Baker (Johnny: blurb + photo on site,
+  2026-12-01; family members' names held back, see approvals-log.md)
 - Youth leader: John Marshall
 - Men's Sunday school: Kevin Webster Jr.
 - Women's Sunday school: Ruth Bosco

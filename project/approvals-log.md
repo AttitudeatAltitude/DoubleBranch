@@ -30,3 +30,19 @@ that wasn't relayed.
   background was cut out; no location metadata in the file).
 - Not leadership-reviewed yet; pre-launch, so it merges (publish gate
   not active). Covered by the full-site review before launch.
+
+## 2026-12-01 — Standing consent for leader bios and photos
+- Kevin: Curt and Noveta confirmed their agreement, and "any photos and
+  bios I give you have been agreed to already." Applies to bios and
+  photos Kevin sends for the person they describe. Does not cover other
+  people named or shown in them (spouses, children): those need their
+  own OK, and no identifiable children in photos regardless.
+
+## 2026-12-01 — Johnny Baker: blurb and photo
+- Kevin sent Johnny's bio (attended since childhood, member 42 years,
+  married 27 years, two children) and a studio headshot. Consent per
+  the standing entry above. Applied: docs/about.html (third person),
+  docs/assets/img/baker.jpg (square crop, 400 px, no metadata).
+- His wife's and children's names were left out: they aren't approved
+  for the public site and the privacy rule bars named family details.
+  Asked Kevin whether they agree to be named.

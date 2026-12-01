@@ -356,3 +356,7 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   assets/img/. Built with Jekyll 3.10.0, checked at 390 and 1200 px.
 - Suggestion: 72 px is small for a couple's photo; consider 96 px
   avatars once a few photos are in (5 min, CSS only).
+
+- Kevin: standing consent for leader bios/photos he sends (logged).
+  Johnny Baker blurb + photo on About; wife's and children's names
+  held back pending their OK.
