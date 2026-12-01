@@ -384,3 +384,6 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - Live Stream Setup app v7: Sunday tab adds step p7b (check framing:
   pulpit/platform only) and a CAUTION with the rule; Task 8 s1 now
   says steps 1-15. Equipment-list Doc's Setup tab not yet updated.
+- Equipment-list Doc, Setup Procedure tab: Sunday step 'Recall preset 1'
+  now adds the framing check; CAUTION with the rule after the service-
+  start steps. Doc keeps 14 pre-service steps (app has 15: separate step).
