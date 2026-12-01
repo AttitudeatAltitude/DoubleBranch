@@ -381,3 +381,6 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - Kevin: Kim's name OK (on About); children's ages left off; D8
   closed (camera bought, streaming ~mid-Dec).
 - Kevin: camera framing = pulpit/platform only (documented).
+- Live Stream Setup app v7: Sunday tab adds step p7b (check framing:
+  pulpit/platform only) and a CAUTION with the rule; Task 8 s1 now
+  says steps 1-15. Equipment-list Doc's Setup tab not yet updated.
