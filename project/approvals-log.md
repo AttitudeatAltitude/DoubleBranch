@@ -54,3 +54,7 @@ that wasn't relayed.
 - Kevin's own bio (verbatim) and studio headshot. Names his wife; taken
   as covered by Kevin sending it (asked him to confirm she's OK). Sons
   not named. Applied: docs/about.html, docs/assets/img/webster.jpg.
+
+## 2026-12-01 — Kim Standridge's name
+- Kevin approved, as designated approver: Kim Standridge named as
+  Golden Days leader on docs/about.html. Bio/photo not yet received.

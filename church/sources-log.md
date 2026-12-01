@@ -136,3 +136,6 @@ is kept (never this repo) · files it fed.
   leadership review Dec 13. Original kept in chat; traced SVGs and
   icons in docs/assets/img/ (logo*.svg, mark-white.svg, favicon.svg,
   apple-touch-icon.png).
+- Kim Standridge name OK; children's ages left off; D8 not needed,
+  streaming to start in ~2 weeks — Kevin, in chat — fed facts.md,
+  ministries.md, media.md, About.

@@ -170,3 +170,11 @@ explicit dated note.
   Reopen if leadership rejects or changes the design.
 - Mission statement: none exists; dropped for now (Kevin). Home gets a
   "What we believe" tile now, before the pastor's review (Kevin).
+
+## 2026-12-01 — D8 live-stream budget: closed, not needed
+- Per Kevin: budget approval not needed; camera already bought;
+  streaming to begin within about two weeks. Camera-framing rule
+  (pulpit/platform only) was never decided; raised with Kevin in chat.
+  Reopen if more equipment spending is proposed.
+- Kim Standridge's name approved for the site (Kevin, as designated
+  approver). Children's church exact ages: left off the site (Kevin).

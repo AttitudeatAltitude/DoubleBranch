@@ -41,7 +41,8 @@ site.
   confirmed (Kevin, 2026-11-06). Open during Sunday school and the
   11:00 service — confirmed (Kevin, 2026-11-06). Children's
   church: led by Melody Cook, during the 11:00 service, "school age" —
-  confirmed (Kevin, 2026-11-08); exact ages to refine later
+  confirmed (Kevin, 2026-11-08); exact ages left off the site (Kevin,
+  2026-12-01)
 
 ## Contact
 - Church phone: none — confirmed (Kevin, 2026-10-19; again 2026-11-28)
@@ -65,6 +66,8 @@ approved at the Nov 8 meeting (approvals-log.md). Spelling as Kevin gave it.
 - Adult Sunday school: Curt and Noveta Leming — blurb + photo on
   site (Kevin relayed, 2026-12-01; approvals-log.md)
 - Nursery and children's church: Melody Cook
+- Golden Days (seniors): Kim Standridge — name approved (Kevin,
+  2026-12-01)
 - Blurbs and photos: each person's OK still needed
 
 ## Online presence

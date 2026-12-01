@@ -10,10 +10,8 @@ STATE — budget 600 words.
 - YouTube channel @DoubleBranchBaptist created, no videos yet (Kevin,
   2026-11-08).
 - Audio-only uploads to YouTube running since 2026-11-08 (Kevin).
-- Budget: Kevin expects leadership to approve up to $1,000 for all
-  live-stream equipment, hoping ≤$500 for the camera — unconfirmed
-  (Kevin, 2026-11-15; was "none", 2026-10-19). Still lead with a $0
-  option.
+- Budget: no approval needed; camera bought (Kevin, 2026-12-01).
+  Live streaming expected to start mid-December 2026 (Kevin).
 - Soundboard: **Zoom LiveTrak L-20** (Kevin, 2026-10-19). Records to SD card
   (20 channels + stereo mix, WAV 44.1/48/96 kHz, 16/24-bit) and works as
   a USB audio interface (retailer spec listings, 2026-10-19). SD-card
@@ -70,5 +68,4 @@ STATE — budget 600 words.
   (Kevin, 2026-11-28).
 - Camera NDI: still black in OBS (Kevin, 2026-11-28); USB picture
   works. Suspected subnet mismatch, unconfirmed.
-- Open: D8 status (camera already bought — approval not recorded);
-  PoE yes/no; who runs it besides the operator.
+- Open: camera framing (pulpit only?); PoE yes/no; who runs it besides the operator.

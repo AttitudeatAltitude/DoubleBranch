@@ -16,8 +16,8 @@ their phase closes.
   we're led); remove draft tags once OK'd — Kevin → pastor
 - [doing] List ministries + recurring events with times and contact role
   — Monday (usually 6:30 PM, calendar) and youth (6/7 PM) times done
-  2026-11-28; events live in the calendar. Golden Days: events only
-  (2026-11-28); leader's name awaits publish OK — Kevin
+  2026-11-28; events live in the calendar. Golden Days: events only,
+  Kim Standridge leads (name OK 2026-12-01)
 - [todo] Pastor bio + photo, with permission to publish — Kevin → pastor
 - [todo] **Building photos**: road sign, front, entrance, empty
   sanctuary; no people. Exterior early/late sun or bright overcast;
@@ -32,8 +32,8 @@ their phase closes.
 - [done] Exact map pin; Directions links use it — Claude, 2026-10-19
 - [done] Street number 18670 Old Highway 112 on the site — Kevin,
   2026-11-28
-- [doing] Remaining visitor answers: nursery done (2026-11-06).
-  Children's church: "school age" for now; exact ages later — Kevin
+- [done] Visitor answers; children's church ages left off (Kevin,
+  2026-12-01)
 - [done] "What to expect" copy on Plan a Visit from Kevin's answers —
   Claude, 2026-10-19
 
@@ -110,4 +110,5 @@ their phase closes.
 - **Live stream to YouTube** — now underway (Kevin's priority,
   runs ahead of phase): OBS on the board PC, L-20 over USB, iuZee NDI
   camera bought; sound fixed, NDI not yet. Detail in church/media.md;
-  D8 budget open. (Kevin, 2026-11-15)
+  D8 closed: camera bought, streaming to start mid-Dec. (Kevin,
+  2026-11-15)
