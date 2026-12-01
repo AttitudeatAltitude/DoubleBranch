@@ -5,26 +5,25 @@ Blocked items name who and since when. Done items are cleared when
 their phase closes.
 
 ## Phase 1 — Content gathering
-- [doing] Fill facts.md — remaining: year founded (mailing, payee,
-  in-person giving done 2026-11-28) — Kevin (a deacon is also
-  gathering info)
+- [done] Fill facts.md — founded 1870 from the bylaws, 2026-12-01
 - [done] Church email doublebranchbaptist@gmail.com on Contact page —
   Kevin set up, 2026-10-21
-- [doing] **Get a copy of the church bylaws and the church's mission
-  statement** (photo or scan is fine) — a deacon is gathering both
-  (2026-10-22); Kevin to remind them (2026-11-28). Feeds beliefs.md and possibly ministries/leadership
-  structure. Original stays outside the repo; distil only.
+- [doing] Bylaws + statement of faith received and on About
+  (2026-12-01). Remaining: a mission statement (none in the bylaws —
+  does one exist?) — Kevin
+- [todo] Church history, 3–5 sentences for About (founding story, old
+  building, past pastors) — ask an older member or a deacon — Kevin
+- [todo] Pastor reviews About drafts (intro, beliefs summary, how
+  we're led); remove draft tags once OK'd — Kevin → pastor
 - [doing] List ministries + recurring events with times and contact role
   — Monday (usually 6:30 PM, calendar) and youth (6/7 PM) times done
   2026-11-28; events live in the calendar. Golden Days: events only
   (2026-11-28); leader's name awaits publish OK — Kevin
 - [todo] Pastor bio + photo, with permission to publish — Kevin → pastor
-- [todo] **Building photos** (agreed 2026-10-19): road sign, front of
-  building, entrance, empty sanctuary. No people. Exterior in the first
-  or last ~2 hours of sun, with the sun behind the photographer; bright
-  overcast also works; avoid midday. Sanctuary mid-morning, lights on.
-  One good building photo is on the church computer (2026-11-28):
-  Kevin to send it; Claude sizes it for docs/assets — Kevin / a member
+- [todo] **Building photos**: road sign, front, entrance, empty
+  sanctuary; no people. Exterior early/late sun or bright overcast;
+  sanctuary mid-morning, lights on. One good photo is on the church
+  computer: Kevin to send; Claude sizes it — Kevin / a member
 - [done] Leader names on About, incl. deacons — leadership approved
   Nov 8 (per Kevin)
 - [doing] Leader blurbs for About (leadership OK'd asking, Nov 8;
@@ -110,3 +109,5 @@ their phase closes.
   runs ahead of phase): OBS on the board PC, L-20 over USB, iuZee NDI
   camera bought; sound fixed, NDI not yet. Detail in church/media.md;
   D8 budget open. (Kevin, 2026-11-15)
+- **Beliefs card on Home** — after the pastor OKs the summary, a Home
+  tile linking to About#beliefs. 10 min. (Claude, 2026-12-01)

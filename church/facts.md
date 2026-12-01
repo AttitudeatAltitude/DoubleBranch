@@ -16,9 +16,11 @@ site.
 - Directions: no clear landmark. Heading north: church on the left,
   just around the bend. Heading west: on the right, just before the
   bend — confirmed (Kevin, 2026-10-19)
-- Affiliation: LeFlore Baptist Association — confirmed (Kevin,
-  2026-11-06). Any state/national convention beyond it: unknown
-- Founded: unknown
+- Affiliation: Southern Baptist; cooperates with SBC, Baptist General
+  Convention of Oklahoma, LeFlore Baptist Association; self-governing
+  — confirmed (bylaws, adopted 2025, via Kevin 2026-12-01)
+- Founded: 1870 — confirmed (bylaws preamble, via Kevin 2026-12-01)
+- Location: "east of Poteau" (bylaws)
 
 ## Services
 - Sunday school: 10:00 AM — confirmed (Kevin, 2026-10-19)

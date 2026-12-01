@@ -3,8 +3,29 @@
 STATE — budget 1200 words. The church's own approved words. Don't
 paraphrase doctrine (church/CLAUDE.md).
 
-Status: unknown. The church has bylaws (Kevin, 2026-10-19); document
-not yet in hand. Expected source for the statement of faith — or for
-which standard confession the church adopts (e.g. Baptist Faith &
-Message 2000, New Hampshire Confession). Log it in sources-log.md when
-received; original stays out of this repo.
+## Statement of faith
+- The Baptist Faith and Message, 1963 edition (SBC, May 9, 1963) —
+  named in the bylaws' Articles of Faith — confirmed (bylaws, adopted
+  2025, via Kevin 2026-12-01).
+- Full text: verbatim in docs/_data/faith.yml (shown on About) and
+  docs/assets/baptist-faith-and-message-1963.pdf (the church's copy).
+- The church's PDF has Articles I–XV only; the 1963 statement also has
+  XVI (Peace and War) and XVII (Religious Liberty). Missing from our
+  copy; not added (need a complete copy from the church).
+- The About page's 7-point summary and intro are Claude drafts, marked
+  for the pastor's review (Kevin, 2026-12-01).
+
+## Foundational principles (bylaws preamble)
+1. The church belongs to Christ; members are stewards of its resources,
+   accountable to God.
+2. Each member has an equal vote in properly called church meetings.
+3. Final authority rests with the majority vote of the members.
+
+## Ordinances (bylaws)
+- Baptism (by immersion) and the Lord's Supper, typically quarterly.
+  Kevin chose not to put these on the site beyond the doctrine text
+  (2026-12-01).
+
+## Church covenant
+- In the bylaws; kept off the site (Kevin, 2026-12-01). Text stays in
+  the source document, not copied here.

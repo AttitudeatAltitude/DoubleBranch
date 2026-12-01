@@ -143,3 +143,20 @@ explicit dated note.
   way people find a church on Search/Maps; fixes Google's misplaced
   address pin. Needs the church Gmail login (held by leaders). Reopen
   if leadership objects to a public listing.
+
+## 2026-12-01 — What goes on the site from the bylaws and statement of faith
+- Decided by Kevin (32 questions). Bylaws treated as adopted.
+- On site: founded 1870 (About + Home intro); "Southern Baptist" on
+  Home, About and search text; full affiliation (SBC, BGCO, LeFlore);
+  beliefs = Claude summary (pastor to review, draft-tagged) + PDF
+  link + every article verbatim with references, one fold-out each,
+  no preamble; short "How our church is led" paragraph; one-line
+  deacon description; leadership team mentioned, not listed; "east of
+  Poteau" on Plan a Visit; one line pointing faith/baptism/joining
+  questions to the pastor; welcome team (Visit) and media ministry
+  (Sermons) mentioned; About intro adapted from the bylaws preamble.
+- Off site: covenant, membership process, baptism and Lord's Supper
+  details, business meetings, missions giving, all internal/financial
+  procedures. Wednesday stays "Bible study". Why: keep bylaw material
+  out unless a visitor needs it (Kevin). Reopen if leadership asks
+  for any of it.

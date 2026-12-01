@@ -363,3 +363,13 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - Kevin: Johnny's family OK being named; added to his blurb.
 - Kevin's own blurb + photo on About.
 - Kevin agreed: leader photos 72 → 96 px (CSS + img attrs).
+- Bylaws (adopted 2025) and BF&M 1963 PDF received. Recommendation +
+  32 questions to Kevin; decisions in decisions-log.md. Built: About
+  intro/beliefs summary/how-we're-led (draft-tagged), 15 BF&M articles
+  as fold-outs from _data/faith.yml, PDF in assets; founded 1870 and
+  full affiliation; Home intro; Visit (east of Poteau, welcome team,
+  pastor line); Sermons (media ministry). PDF has only Articles I–XV.
+  Checked at 390 px, no overflow.
+- Suggestion: once the pastor OKs the beliefs summary, add the same
+  7 points as a 'What we believe' link card on the Home page
+  (10 min) — a common first question for visitors. Proposed.

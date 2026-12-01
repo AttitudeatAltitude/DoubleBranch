@@ -124,3 +124,11 @@ is kept (never this repo) · files it fed.
   docs/assets/img/baker.jpg. Family names in the bio not committed.
 - Kevin Webster Jr. bio + headshot — Kevin, in chat; original not
   committed — fed facts.md, docs/about.html, docs/assets/img/webster.jpg.
+- Baptist_Faith_and_Message_1963.pdf (9 pp, Articles I–XV only) —
+  Kevin, in chat. Original kept in chat; the site uses a copy as
+  docs/assets/baptist-faith-and-message-1963.pdf (the file the site
+  links to) — fed beliefs.md, docs/_data/faith.yml, About.
+- DBBC_By_Laws_-_Draft_5.15.25.docx (preamble dated May 11, 2025;
+  adopted as-is per Kevin) — Kevin, in chat; original kept in chat
+  only, not committed — fed facts.md (founded 1870, affiliation),
+  beliefs.md, ministries.md, About/Home/Visit/Sermons pages.

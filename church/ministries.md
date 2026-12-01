@@ -30,3 +30,7 @@ contact role, status. Leader names: see facts.md (approved
   time — confirmed (Kevin, 2026-11-28). Leader: named by Kevin
   2026-11-28; not on the Nov 8 approved-names list, so name kept out
   of the repo until approved
+- Welcome Team: greets visitors at the door — per bylaws committee
+  list; Kevin OK'd saying so on Plan a Visit (2026-12-01)
+- Media Ministry: records each sermon for YouTube — per bylaws; on
+  Sermons (Kevin, 2026-12-01)

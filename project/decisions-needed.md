@@ -31,3 +31,13 @@ $500–$725, camera $360–$450; plus ~$70/yr music licence if needed.
 Also: what the camera may show (recommend pulpit/platform only, no
 congregation). Options: approve $1,000 cap; approve less. Recommendation: approve the $1,000 cap,
 spend nothing until the upload speed test and a $0 test stream pass.
+
+## Bylaws follow-ups — leadership (raised 2026-12-01)
+- Pastor: review the About drafts (intro, 7-point beliefs summary,
+  "How our church is led"). Recommendation: approve or mark edits.
+- Complete copy of the Baptist Faith and Message 1963: ours stops at
+  Article XV (missing XVI Peace and War, XVII Religious Liberty).
+- Treasurer: are year-end giving statements sent? If yes, say so on
+  Give.
+- Bylaws typos (no site impact): John 12:35 → 13:35; "Matthew 1
+  8:15-20"; "Holy spirit"; "secure it delay" (likely "without delay").

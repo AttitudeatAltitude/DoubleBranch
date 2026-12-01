@@ -22,6 +22,7 @@ in one place, so you change them once:
 | Church name, address, map link, exact map pin, email, YouTube | `_data/church.yml` |
 | Upcoming events | The ministry calendars on the church Google account (listed with colors under `calendars` in `_data/church.yml`), not a file here |
 | Ministries list | `_data/ministries.yml` |
+| Statement of faith (About page) | `_data/faith.yml`: the Baptist Faith and Message (1963), word for word; PDF in `assets/` |
 | Menu at the top | `_data/nav.yml` |
 | Header, footer, preview banner | `_layouts/default.html` |
 | Photos (leaders, building) | `assets/img/` — about 400 px wide, under 300 KB; no photos of children. Leader photos are round, 96 px, on the About page |

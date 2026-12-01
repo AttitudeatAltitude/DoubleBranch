@@ -1,27 +1,28 @@
 ---
 layout: default
 title: "About"
-description: "Who we are, what we believe, and who leads Double Branch Baptist Church in Poteau, Oklahoma."
+description: "Who we are, what we believe, and who leads Double Branch Baptist Church, a Southern Baptist church in Poteau, Oklahoma, since 1870."
 eyebrow: "About us"
 heading: "About Double Branch"
-lede: "A Baptist church in Poteau, Oklahoma, led by its pastor and deacons."
+lede: "A Southern Baptist church just east of Poteau, Oklahoma, since 1870."
 ---
     <nav class="wrap jump" aria-label="On this page">
-      <a href="#who">Who we are</a> <a href="#beliefs">What we believe</a> <a href="#leaders">Our leaders</a>
+      <a href="#who">Who we are</a> <a href="#beliefs">What we believe</a> <a href="#led">How we're led</a> <a href="#leaders">Our leaders</a>
     </nav>
 
     <section class="section" id="who">
       <div class="wrap">
         <h2>Who we are</h2>
-        <p class="tbd">[TBD: a short introduction to the church, approved by leadership.]</p>
+        <p><span class="tbd">Draft: awaiting the pastor's review</span></p>
+        <p>Double Branch Baptist Church is a historic church just east of Poteau. Since its founding in 1870, the church has quietly gone about the work of worship, evangelism, and Christian service to others. We're grateful for that history, and our eyes are on the future: what the Lord would have us be and do.</p>
         <div class="grid grid-2">
           <div class="card">
             <h3>Founded</h3>
-            <p><span class="tbd">[TBD: year founded]</span></p>
+            <p>1870</p>
           </div>
           <div class="card">
             <h3>Affiliation</h3>
-            <p>Member of the LeFlore Baptist Association.</p>
+            <p>A Southern Baptist church, cooperating with the Baptist General Convention of Oklahoma and the LeFlore Baptist Association.</p>
           </div>
         </div>
       </div>
@@ -30,7 +31,44 @@ lede: "A Baptist church in Poteau, Oklahoma, led by its pastor and deacons."
     <section class="section" id="beliefs">
       <div class="wrap">
         <h2>What we believe</h2>
-        <p class="tbd">[TBD: the church's statement of faith, in its own words from the bylaws.]</p>
+        <p><span class="tbd">Draft summary: awaiting the pastor's review</span></p>
+        <ul class="belief-points">
+          <li><strong>The Bible</strong> was written by men divinely inspired. It has God for its author, salvation for its end, and truth, without any mixture of error, for its matter.</li>
+          <li><strong>God</strong> is one, the Creator and Ruler of the universe, revealed to us as Father, Son, and Holy Spirit.</li>
+          <li><strong>Jesus Christ</strong> is the eternal Son of God, born of the virgin Mary. He died on the cross to redeem us from sin, was raised from the dead, and will return in power and glory.</li>
+          <li><strong>Salvation</strong> is offered freely to all who accept Jesus Christ as Lord and Saviour, turning from sin to God in repentance and faith.</li>
+          <li><strong>The church</strong> is a local body of baptized believers, governing itself under the Lordship of Jesus Christ, with pastors and deacons as its officers.</li>
+          <li><strong>Baptism</strong> is the immersion of a believer in water. <strong>The Lord's Supper</strong> remembers Christ's death and looks ahead to His return.</li>
+          <li><strong>Every Christian</strong> is called to make disciples of all nations and to serve others in love.</li>
+        </ul>
+        <p>We hold to <cite>The Baptist Faith and Message</cite> (1963). Read each article below, or <a href="assets/baptist-faith-and-message-1963.pdf">download the full statement (PDF)</a>.</p>
+        <div class="articles">
+          {%- for article in site.data.faith %}
+          <details>
+            <summary>{{ article.number }}. {{ article.title }}</summary>
+            {%- for part in article.parts %}
+            {%- if part.heading %}
+            <h4>{{ part.heading }}</h4>
+            {%- endif %}
+            {%- for para in part.text %}
+            <p>{{ para }}</p>
+            {%- endfor %}
+            {%- if part.refs %}
+            <p class="refs">{{ part.refs }}</p>
+            {%- endif %}
+            {%- endfor %}
+          </details>
+          {%- endfor %}
+        </div>
+        <p class="note"><span class="tbd">[TBD: our copy ends at Article XV. The 1963 statement also has Articles XVI and XVII; to be added from a complete copy.]</span></p>
+      </div>
+    </section>
+
+    <section class="section" id="led">
+      <div class="wrap">
+        <h2>How our church is led</h2>
+        <p><span class="tbd">Draft: awaiting the pastor's review</span></p>
+        <p>Our church belongs to Christ, and our members are stewards of what He has given us. Decisions are made by the congregation, where every member has an equal vote. Our pastor and deacons lead and serve the church, together with a leadership team that helps plan its ministry.</p>
       </div>
     </section>
 
@@ -50,6 +88,7 @@ lede: "A Baptist church in Poteau, Oklahoma, led by its pastor and deacons."
         </div>
 
         <h3 class="group-title">Deacons</h3>
+        <p class="note">Deacons are servants of the church. They guard its unity and advise the pastor in the work of the church.</p>
         <div class="grid grid-2">
           <div class="card leader">
             <div class="avatar-placeholder" aria-hidden="true">Photo</div>
