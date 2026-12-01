@@ -68,4 +68,7 @@ STATE — budget 600 words.
   (Kevin, 2026-11-28).
 - Camera NDI: still black in OBS (Kevin, 2026-11-28); USB picture
   works. Suspected subnet mismatch, unconfirmed.
-- Open: camera framing (pulpit only?); PoE yes/no; who runs it besides the operator.
+- Camera framing: pulpit and platform only; congregation never shown
+  — decided (Kevin, 2026-12-01: "already decided on"). Protects
+  members and children who haven't agreed to be on YouTube.
+- Open: PoE yes/no; who runs it besides the operator.

@@ -178,3 +178,9 @@ explicit dated note.
   Reopen if more equipment spending is proposed.
 - Kim Standridge's name approved for the site (Kevin, as designated
   approver). Children's church exact ages: left off the site (Kevin).
+
+## 2026-12-01 — Live-stream camera framing
+- Pulpit and platform only; the congregation is not shown. Per Kevin,
+  already decided before today (decider and date not recorded). Why:
+  privacy rule — no identifiable children, adults only with consent.
+  Reopen only with leadership approval and a consent plan.

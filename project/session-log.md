@@ -380,3 +380,4 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   logo capped at 320 px on phones so service times stay near the top.
 - Kevin: Kim's name OK (on About); children's ages left off; D8
   closed (camera bought, streaming ~mid-Dec).
+- Kevin: camera framing = pulpit/platform only (documented).
