@@ -46,3 +46,6 @@ that wasn't relayed.
 - His wife's and children's names were left out: they aren't approved
   for the public site and the privacy rule bars named family details.
   Asked Kevin whether they agree to be named.
+- Follow-up, same day: per Kevin, Sara, Anniston and Trey are fine
+  being named. Names added to docs/about.html. Children's ages not
+  stated; names only, no photos of them.
