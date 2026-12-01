@@ -77,7 +77,7 @@ their phase closes.
   (postcard/video). Add website URL at launch — Kevin
 - [todo] Connect domain at launch (steps: session-log 2026-11-17) —
   Kevin / Claude
-- [todo] Link site from Facebook page — whoever runs it
+- [todo] Link site from Facebook — whoever runs it
 
 ## Phase 4 — Post-launch
 - [done] Weekly check-in: scheduled task "Weekly website check-in",
