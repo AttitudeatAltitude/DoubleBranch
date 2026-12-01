@@ -58,7 +58,8 @@ approved at the Nov 8 meeting (approvals-log.md). Spelling as Kevin gave it.
 - Youth leader: John Marshall
 - Men's Sunday school: Kevin Webster Jr.
 - Women's Sunday school: Ruth Bosco
-- Adult Sunday school: Curt and Noveta Leming
+- Adult Sunday school: Curt and Noveta Leming — blurb + photo on
+  site (Kevin relayed, 2026-12-01; approvals-log.md)
 - Nursery and children's church: Melody Cook
 - Blurbs and photos: each person's OK still needed
 

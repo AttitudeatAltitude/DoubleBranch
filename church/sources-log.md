@@ -113,3 +113,8 @@ is kept (never this repo) · files it fed.
   fixed, NDI still black, OBS streams via linked YouTube account — Kevin,
   in chat — fed facts.md, ministries.md, media.md, Give and Events &
   Ministries pages.
+
+## 2026-12-01
+- Curt and Noveta Leming blurb + photo (IMG_3816.jpeg) — Kevin, in
+  chat; original kept in the chat only, not committed — fed facts.md,
+  docs/about.html; web crop in docs/assets/img/leming.jpg.

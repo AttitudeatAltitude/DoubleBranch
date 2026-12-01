@@ -347,3 +347,12 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - 2026-11-29: Kevin: PC audio not through L-20 speakers. Claude guessed ch 19/20
   (wrong); Kevin found it: ch 17/18 on USB 1-2. Recorded in media.md
   with the loop warning.
+
+## 2026-12-01 — First leader blurb
+- Gave Kevin the leader bio + photo request text (Melody: no kids in
+  the photo; Kim: OK to publish name).
+- Curt and Noveta Leming: blurb on About; photo cropped 400 px (33 KB)
+  to exclude a family canvas with children; .avatar CSS; README lists
+  assets/img/. Built with Jekyll 3.10.0, checked at 390 and 1200 px.
+- Suggestion: 72 px is small for a couple's photo; consider 96 px
+  avatars once a few photos are in (5 min, CSS only).

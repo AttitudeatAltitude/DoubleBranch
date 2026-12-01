@@ -206,6 +206,7 @@ address { font-style: normal; }
   border: 2px dashed var(--tbd-line); background: var(--tbd-bg);
   display: grid; place-items: center; font-size: .75rem; color: var(--ink-soft);
 }
+.avatar { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; }
 .note { font-size: .95rem; color: var(--ink-soft); margin-top: .75rem; }
 .section-alt .person, .section-alt .leader { background: var(--cream); }
 
