@@ -387,3 +387,6 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - Equipment-list Doc, Setup Procedure tab: Sunday step 'Recall preset 1'
   now adds the framing check; CAUTION with the rule after the service-
   start steps. Doc keeps 14 pre-service steps (app has 15: separate step).
+- Logo workshop with Kevin (8 questions); built the Claude Doc
+  handout "Double Branch Logo: What It Means" (parts table with KJV
+  verses, decision, one-color request, name-origin question).

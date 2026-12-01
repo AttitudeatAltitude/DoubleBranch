@@ -36,8 +36,9 @@ charity profile. Fallback until chosen: give in person or by mail.
 
 ## Logo — leadership, Dec 13 meeting
 Draft logo is on the preview (header, Home, tab icon). Options:
-approve; approve with changes; reject. Design notes from Claude, for
-whoever refines it: "Poteau, Oklahoma" line is hard to read when
-small; thin gold lines may vanish at small sizes; the left hill
-outline overlaps itself near the cross. If approved: site colors move
-to the logo's navy (#002144) and gold (#cc862d).
+approve; approve with changes; reject. Also asked: a one-color
+version (all navy, all white). Kevin's handout (Claude Doc "Double
+Branch Logo: What It Means", https://claude.ai/artifact/AiWDoHfr3ipnuswETxudHR)
+proposes meanings, led by Christ the Branch / His branches (Jer 23:5,
+John 15:5). If approved: site re-themed to navy (#002144) and gold
+(#cc862d), plus an "Our logo" note on About.

@@ -10,8 +10,8 @@ their phase closes.
   Kevin set up, 2026-10-21
 - [done] Bylaws + statement of faith on About (2026-12-01). No
   mission statement exists; dropped for now (Kevin, 2026-12-01)
-- [todo] Church history, 3–5 sentences for About (founding story, old
-  building, past pastors) — ask an older member or a deacon — Kevin
+- [todo] Church history for About, incl. where the name "Double
+  Branch" comes from (two creeks?) — ask an older member — Kevin
 - [todo] Pastor reviews About drafts (intro, beliefs summary, how
   we're led); remove draft tags once OK'd — Kevin → pastor
 - [doing] List ministries + recurring events with times and contact role
@@ -51,7 +51,8 @@ their phase closes.
 - [done] Home "What we believe" tile → About#beliefs (Kevin, 2026-12-01)
 - [doing] Draft logo on site (header mark, Home, tab icon; SVG traced
   from Kevin's PNG) — leadership reviews Dec 13; then swap files if
-  changed and re-theme site to navy/gold if approved — Kevin / Claude
+  changed, re-theme to navy/gold and add "Our logo" note on About if
+  approved — Kevin / Claude
 - [todo] Fill page copy as church/ facts are confirmed — Claude
 - [todo] **~80% of V1 ready for leadership's Nov 8 meeting** — Claude
   (copy) / Kevin (facts, photos)

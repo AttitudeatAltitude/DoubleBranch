@@ -184,3 +184,11 @@ explicit dated note.
   already decided before today (decider and date not recorded). Why:
   privacy rule — no identifiable children, adults only with consent.
   Reopen only with leadership approval and a consent plan.
+
+## 2026-12-01 — Logo handout for Dec 13
+- Kevin's choices: designer gave no meanings; name origin unknown;
+  hills = Poteau area / Cavanal Hill; lead meaning = Christ the Branch
+  and His branches; verses quoted KJV; only design request to
+  leadership = a one-color version (Claude's other design notes
+  dropped); after approval, a short "Our logo" note on About. Creek
+  reading held back until the name's origin is confirmed.
