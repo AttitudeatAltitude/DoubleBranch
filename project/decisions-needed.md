@@ -41,3 +41,11 @@ spend nothing until the upload speed test and a $0 test stream pass.
   Give.
 - Bylaws typos (no site impact): John 12:35 → 13:35; "Matthew 1
   8:15-20"; "Holy spirit"; "secure it delay" (likely "without delay").
+
+## Logo — leadership, Dec 13 meeting
+Draft logo is on the preview (header, Home, tab icon). Options:
+approve; approve with changes; reject. Design notes from Claude, for
+whoever refines it: "Poteau, Oklahoma" line is hard to read when
+small; thin gold lines may vanish at small sizes; the left hill
+outline overlaps itself near the cross. If approved: site colors move
+to the logo's navy (#002144) and gold (#cc862d).

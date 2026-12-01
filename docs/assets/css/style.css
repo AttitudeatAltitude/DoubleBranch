@@ -84,7 +84,10 @@ a:hover { color: var(--pine); }
   color: #fff; text-decoration: none;
 }
 .brand:hover { color: #fff; }
-.brand svg { flex: none; }
+.brand-mark { flex: none; height: 38px; width: auto; }
+.hero-logo { margin: 0 0 1rem; line-height: 0; }
+.hero-logo img { width: 100%; max-width: 320px; height: auto; }
+@media (min-width: 40rem) { .hero-logo img { max-width: 560px; } }
 .brand-name { font-family: var(--serif); font-size: 1.2rem; line-height: 1.1; }
 .brand-name small {
   display: block; font-family: var(--sans); font-size: .75rem;

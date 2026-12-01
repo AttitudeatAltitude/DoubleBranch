@@ -8,9 +8,8 @@ their phase closes.
 - [done] Fill facts.md — founded 1870 from the bylaws, 2026-12-01
 - [done] Church email doublebranchbaptist@gmail.com on Contact page —
   Kevin set up, 2026-10-21
-- [doing] Bylaws + statement of faith received and on About
-  (2026-12-01). Remaining: a mission statement (none in the bylaws —
-  does one exist?) — Kevin
+- [done] Bylaws + statement of faith on About (2026-12-01). No
+  mission statement exists; dropped for now (Kevin, 2026-12-01)
 - [todo] Church history, 3–5 sentences for About (founding story, old
   building, past pastors) — ask an older member or a deacon — Kevin
 - [todo] Pastor reviews About drafts (intro, beliefs summary, how
@@ -42,14 +41,17 @@ their phase closes.
 - [blocked] D3 online giving — leadership comparing (incl. Venmo),
   since 2026-11-08. One-page comparison sent to Kevin 2026-11-08
   (not committed); summary in decisions-needed.md
-- [done] Site skeleton (runs ahead of phase, Kevin asked) — 7 pages
-  (D5), Jekyll (D2): shared layout; services, church, nav, events,
-  ministries in `docs/_data/`; preview banner + noindex via
-  `preview:` in `_config.yml` — Claude, 2026-10-19
+- [done] Site skeleton (ran ahead of phase, Kevin asked): 7 pages
+  (D5), Jekyll (D2), data in `docs/_data/`, preview banner + noindex
+  — Claude, 2026-10-19
 - [done] Events page embeds the church Google Calendar (agenda view)
   with subscribe buttons; events.yml removed — Claude, 2026-11-08.
   Kevin to confirm the calendar is public and shows on a phone
 - [done] Leader photos 72 → 96 px (Kevin agreed) — Claude, 2026-12-01
+- [done] Home "What we believe" tile → About#beliefs (Kevin, 2026-12-01)
+- [doing] Draft logo on site (header mark, Home, tab icon; SVG traced
+  from Kevin's PNG) — leadership reviews Dec 13; then swap files if
+  changed and re-theme site to navy/gold if approved — Kevin / Claude
 - [todo] Fill page copy as church/ facts are confirmed — Claude
 - [todo] **~80% of V1 ready for leadership's Nov 8 meeting** — Claude
   (copy) / Kevin (facts, photos)
@@ -109,5 +111,3 @@ their phase closes.
   runs ahead of phase): OBS on the board PC, L-20 over USB, iuZee NDI
   camera bought; sound fixed, NDI not yet. Detail in church/media.md;
   D8 budget open. (Kevin, 2026-11-15)
-- **Beliefs card on Home** — after the pastor OKs the summary, a Home
-  tile linking to About#beliefs. 10 min. (Claude, 2026-12-01)

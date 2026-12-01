@@ -373,3 +373,8 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - Suggestion: once the pastor OKs the beliefs summary, add the same
   7 points as a 'What we believe' link card on the Home page
   (10 min) — a common first question for visitors. Proposed.
+- Kevin: no mission statement (dropped); Home "What we believe" tile
+  added. Draft logo: 8 questions; traced PNG to SVG (potracer), white
+  versions for header and Home hero, cross tab icon; colors unchanged
+  until Dec 13. Logo design notes on the leadership list. Home hero
+  logo capped at 320 px on phones so service times stay near the top.

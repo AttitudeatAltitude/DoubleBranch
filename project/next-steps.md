@@ -14,12 +14,13 @@ of phase (Kevin's priority, 2026-11-15).
    then D8, Task 5.
 4. **Domain**: DoubleBranchBaptist.org bought? Connect at launch.
 5. **Google Business Profile** — create and request verification.
-6. **Still needed**: mission statement (if one exists), church history,
+6. **Dec 13 leadership meeting**: logo decision (on preview now),
+   pastor review, D8, D3. Still needed: church history,
    complete Baptist Faith and Message copy (Articles XVI–XVII), OK for
    the Golden Days leader's name, building photo from church computer.
 7. **D3 giving** — EIN and church bank account first.
 
-Leadership list: pastor review of About drafts; D8 live-stream budget
+Leadership list (Dec 13): logo; pastor review of About drafts; D8 live-stream budget
 + framing; D3 giving (EIN, bank account); giving statements?; full
 1963 BF&M copy; Golden Days leader's name; bylaws typos; CCLI licence
 held?

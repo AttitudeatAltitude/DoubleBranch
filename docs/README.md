@@ -26,6 +26,7 @@ in one place, so you change them once:
 | Menu at the top | `_data/nav.yml` |
 | Header, footer, preview banner | `_layouts/default.html` |
 | Photos (leaders, building) | `assets/img/` — about 400 px wide, under 300 KB; no photos of children. Leader photos are round, 96 px, on the About page |
+| Logo (draft, for Dec 13 leadership review) | `assets/img/`: `logo.svg` (full color), `logo-white.svg` (Home), `mark-white.svg` (header), `favicon.svg` + `apple-touch-icon.png` (browser tab, phone bookmark). Traced from the PNG Kevin sent; replace all five if the design changes |
 | Colors, fonts, layout | `assets/css/style.css` (colors are at the top) |
 | Preview mode on/off | `_config.yml` |
 

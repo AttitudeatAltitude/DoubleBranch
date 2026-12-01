@@ -132,3 +132,7 @@ is kept (never this repo) · files it fed.
   adopted as-is per Kevin) — Kevin, in chat; original kept in chat
   only, not committed — fed facts.md (founded 1870, affiliation),
   beliefs.md, ministries.md, About/Home/Visit/Sermons pages.
+- Draft church logo PNG (1536×1024) — Kevin, in chat; pending
+  leadership review Dec 13. Original kept in chat; traced SVGs and
+  icons in docs/assets/img/ (logo*.svg, mark-white.svg, favicon.svg,
+  apple-touch-icon.png).

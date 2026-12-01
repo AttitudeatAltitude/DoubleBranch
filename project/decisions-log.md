@@ -160,3 +160,13 @@ explicit dated note.
   procedures. Wednesday stays "Bible study". Why: keep bylaw material
   out unless a visitor needs it (Kevin). Reopen if leadership asks
   for any of it.
+
+## 2026-12-01 — Draft logo on the preview site
+- Decided by Kevin. Logo is a first draft for leadership's Dec 13
+  meeting. Placed: header (white mark + text name), Home hero (white
+  full logo as the h1), browser tab/phone icon (cross). No "draft"
+  label (preview banner covers it). Traced to SVG by Claude. Site
+  colors stay pine/clay until approval; re-theme to navy/gold after.
+  Reopen if leadership rejects or changes the design.
+- Mission statement: none exists; dropped for now (Kevin). Home gets a
+  "What we believe" tile now, before the pastor's review (Kevin).
