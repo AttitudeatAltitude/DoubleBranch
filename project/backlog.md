@@ -50,6 +50,7 @@ their phase closes.
 - [done] Events page embeds the church Google Calendar (agenda view)
   with subscribe buttons; events.yml removed — Claude, 2026-11-08.
   Kevin to confirm the calendar is public and shows on a phone
+- [done] Leader photos 72 → 96 px (Kevin agreed) — Claude, 2026-12-01
 - [todo] Fill page copy as church/ facts are confirmed — Claude
 - [todo] **~80% of V1 ready for leadership's Nov 8 meeting** — Claude
   (copy) / Kevin (facts, photos)
@@ -109,5 +110,3 @@ their phase closes.
   runs ahead of phase): OBS on the board PC, L-20 over USB, iuZee NDI
   camera bought; sound fixed, NDI not yet. Detail in church/media.md;
   D8 budget open. (Kevin, 2026-11-15)
-- **Bigger leader photos** — 72 px circles are small for couples;
-  96 px once a few photos are in. 5 min, CSS only. (Claude, 2026-12-01)

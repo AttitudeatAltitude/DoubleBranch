@@ -362,3 +362,4 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   held back pending their OK.
 - Kevin: Johnny's family OK being named; added to his blurb.
 - Kevin's own blurb + photo on About.
+- Kevin agreed: leader photos 72 → 96 px (CSS + img attrs).
