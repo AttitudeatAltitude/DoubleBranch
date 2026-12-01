@@ -49,3 +49,8 @@ that wasn't relayed.
 - Follow-up, same day: per Kevin, Sara, Anniston and Trey are fine
   being named. Names added to docs/about.html. Children's ages not
   stated; names only, no photos of them.
+
+## 2026-12-01 — Kevin Webster Jr.: blurb and photo
+- Kevin's own bio (verbatim) and studio headshot. Names his wife; taken
+  as covered by Kevin sending it (asked him to confirm she's OK). Sons
+  not named. Applied: docs/about.html, docs/assets/img/webster.jpg.

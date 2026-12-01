@@ -122,3 +122,5 @@ is kept (never this repo) · files it fed.
 - Johnny Baker bio + headshot (Picture.jpeg) — Kevin, in chat;
   original kept in the chat only — fed facts.md, docs/about.html,
   docs/assets/img/baker.jpg. Family names in the bio not committed.
+- Kevin Webster Jr. bio + headshot — Kevin, in chat; original not
+  committed — fed facts.md, docs/about.html, docs/assets/img/webster.jpg.

@@ -361,3 +361,4 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   Johnny Baker blurb + photo on About; wife's and children's names
   held back pending their OK.
 - Kevin: Johnny's family OK being named; added to his blurb.
+- Kevin's own blurb + photo on About.

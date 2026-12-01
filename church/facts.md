@@ -57,7 +57,8 @@ approved at the Nov 8 meeting (approvals-log.md). Spelling as Kevin gave it.
 - Deacons: Danny Bosco, Johnny Baker (Johnny: blurb + photo on site,
   2026-12-01; family named with their OK, 2026-12-01)
 - Youth leader: John Marshall
-- Men's Sunday school: Kevin Webster Jr.
+- Men's Sunday school: Kevin Webster Jr. — blurb + photo on site
+  (Kevin, 2026-12-01)
 - Women's Sunday school: Ruth Bosco
 - Adult Sunday school: Curt and Noveta Leming — blurb + photo on
   site (Kevin relayed, 2026-12-01; approvals-log.md)
