@@ -28,7 +28,7 @@ their phase closes.
 - [done] Leader names on About, incl. deacons — leadership approved
   Nov 8 (per Kevin)
 - [doing] Leader blurbs for About (leadership OK'd asking, Nov 8;
-  Kevin sending the ask week of 2026-11-29):
+  ask sent; Lemings on site 2026-12-01):
   pastor, each deacon, each ministry leader — 1–2 sentences, each
   person's OK; photos optional, under the photo policy — Kevin
 - [done] Exact map pin; Directions links use it — Claude, 2026-10-19
@@ -109,3 +109,5 @@ their phase closes.
   runs ahead of phase): OBS on the board PC, L-20 over USB, iuZee NDI
   camera bought; sound fixed, NDI not yet. Detail in church/media.md;
   D8 budget open. (Kevin, 2026-11-15)
+- **Bigger leader photos** — 72 px circles are small for couples;
+  96 px once a few photos are in. 5 min, CSS only. (Claude, 2026-12-01)
