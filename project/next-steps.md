@@ -9,7 +9,7 @@ of phase (Kevin's priority, 2026-11-15).
 1. **Pastor review** of the About drafts (intro, beliefs summary, how
    we're led) — the last big content gap on About.
 2. **Leader blurbs** — 4 in (Lemings, Johnny, Kevin, Danny); waiting on
-   pastor, John, Ruth, Melody, Kim.
+   pastor, John, Ruth (ask via Danny), Melody, Kim.
 3. **Live stream**: sound fixed; camera NDI still black — subnet check;
    then Task 5; streaming to start ~mid-Dec.
 4. **Domain**: DoubleBranchBaptist.org bought? Connect at launch.
