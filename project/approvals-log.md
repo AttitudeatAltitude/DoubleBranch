@@ -58,3 +58,12 @@ that wasn't relayed.
 ## 2026-12-01 — Kim Standridge's name
 - Kevin approved, as designated approver: Kim Standridge named as
   Golden Days leader on docs/about.html. Bio/photo not yet received.
+
+## 2026-12-02 — Danny Bosco: blurb and photo
+- Kevin sent Danny's bio and a studio headshot. Consent per the
+  standing entry of 2026-12-01. Applied: docs/about.html, with
+  spelling fixed ("chruch" → "church"), "2" → "two", commas trimmed;
+  wording otherwise as sent. docs/assets/img/bosco-danny.jpg (400 px
+  square crop, metadata stripped). Wife and children not named.
+- Pre-launch, so it merges (publish gate not active). Covered by the
+  full-site review before launch.

@@ -390,3 +390,9 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - Logo workshop with Kevin (8 questions); built the Claude Doc
   handout "Double Branch Logo: What It Means" (parts table with KJV
   verses, decision, one-color request, name-origin question).
+
+## 2026-12-02
+- Danny Bosco blurb + photo on About (spelling fixed). Checked at
+  390 px, no overflow. Leader blurbs now 4 of 9.
+- Suggestion: Ruth Bosco's blurb could be asked for alongside Danny's
+  if they're family — one conversation instead of two. Proposed.

@@ -139,3 +139,8 @@ is kept (never this repo) · files it fed.
 - Kim Standridge name OK; children's ages left off; D8 not needed,
   streaming to start in ~2 weeks — Kevin, in chat — fed facts.md,
   ministries.md, media.md, About.
+
+## 2026-12-02
+- Danny Bosco bio + headshot (IMG_6658.jpeg) — Kevin, in chat;
+  original kept in the chat only, not committed — fed facts.md,
+  docs/about.html; web crop in docs/assets/img/bosco-danny.jpg.
