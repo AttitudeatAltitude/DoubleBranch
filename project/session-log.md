@@ -407,3 +407,7 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   team does (as the Deacons group has), in words the pastor or team
   supplies — 5 min, tells visitors why these names are listed.
   Proposed.
+- Kevin agreed to the leadership-team line, sourced from the bylaws.
+  Bylaws original was never committed (sources-log 2026-12-01) and
+  the team section wasn't distilled; asked Kevin to re-send it.
+  Curt's blurb stays; removal reason recorded in decisions-log.

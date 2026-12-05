@@ -5,7 +5,7 @@ Blocked items name who and since when. Done items are cleared when
 their phase closes.
 
 ## Phase 1 — Content gathering
-- [done] Fill facts.md — founded 1870 from the bylaws, 2026-12-01
+- [done] facts.md founded 1870 — 2026-12-01
 - [done] Church email doublebranchbaptist@gmail.com on Contact page —
   Kevin set up, 2026-10-21
 - [done] Bylaws + statement of faith on About (2026-12-01). No
@@ -26,6 +26,8 @@ their phase closes.
 - [done] Leader names on About — Nov 8; regrouped 2026-12-05
 - [doing] About blurbs, 1–2 sentences, each person's OK. On site:
   Danny, Johnny, Curt. Waiting: pastor, John Marshall, Sam Abbott — Kevin
+- [blocked] Leadership team one-liner on About from the bylaws (agreed
+  12-05) — Kevin to re-send bylaws or paste that section
 - [done] Exact map pin; Directions links use it — Claude, 2026-10-19
 - [done] Street number 18670 Old Highway 112 on the site — Kevin,
   2026-11-28
@@ -94,9 +96,6 @@ their phase closes.
   `docs/README.md`)
 
 ## Proposed (not yet agreed)
-- **Leadership team one-liner** on About: what the team does, like
-  the Deacons note; wording from the pastor or team. 5 min. (Claude,
-  2026-12-05)
 - **Search-engine "church card" data** — add a hidden block to the
   layout that tells Google, in its own format (schema.org `Church`),
   the name, address, and service times, all read from `_data/`. About

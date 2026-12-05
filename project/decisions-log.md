@@ -199,3 +199,9 @@ explicit dated note.
   Marshall, Curt Leming, Sam Abbott. Why: not recorded (Kevin's call).
   Ministries stay on Events & Ministries without names. Reopen if
   leadership wants ministry leaders named again.
+
+## 2026-12-05 — Note to the entry above (why ministry leaders came off)
+- Why (Kevin, same day): simpler to maintain over time — ministry
+  roles change as people come and go; pastor, deacons and leadership
+  team change less often. Curt's card keeps the Leming couple blurb
+  and photo as approved (Kevin). Reopen as above.
