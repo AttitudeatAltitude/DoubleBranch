@@ -36,7 +36,7 @@ in one place, so you change them once:
 |---|---|---|
 | `index.html` | Home | Service times and address first, then links to the main pages |
 | `visit.html` | Plan a Visit | First-time visitors: when, where, directions, common questions |
-| `about.html` | About | Who we are, statement of faith, and short blurbs on the pastor, deacons, and ministry leaders |
+| `about.html` | About | Who we are, statement of faith, and short blurbs on the pastor, deacons, and leadership team |
 | `sermons.html` | Sermons | Newest sermon from the church YouTube channel (automatic), plus live and channel links |
 | `events.html` | Events & Ministries | Weekly schedule, upcoming events (Google Calendar), ministries |
 | `give.html` | Give | Ways to give |
