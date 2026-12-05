@@ -23,19 +23,15 @@ their phase closes.
   sanctuary; no people. Exterior early/late sun or bright overcast;
   sanctuary mid-morning, lights on. One good photo is on the church
   computer: Kevin to send; Claude sizes it — Kevin / a member
-- [done] Leader names on About, incl. deacons — leadership approved
-  Nov 8 (per Kevin)
-- [doing] Leader blurbs for About (leadership OK'd asking, Nov 8;
-  ask sent; Lemings, Johnny Baker, Kevin on site 2026-12-01; Danny 12-02):
-  pastor, each deacon, each ministry leader — 1–2 sentences, each
-  person's OK; photos optional, under the photo policy — Kevin
+- [done] Leader names on About — Nov 8; regrouped 2026-12-05
+- [doing] About blurbs, 1–2 sentences, each person's OK. On site:
+  Danny, Johnny, Curt. Waiting: pastor, John Marshall, Sam Abbott — Kevin
 - [done] Exact map pin; Directions links use it — Claude, 2026-10-19
 - [done] Street number 18670 Old Highway 112 on the site — Kevin,
   2026-11-28
 - [done] Visitor answers; children's church ages left off (Kevin,
   2026-12-01)
-- [done] "What to expect" copy on Plan a Visit from Kevin's answers —
-  Claude, 2026-10-19
+- [done] "What to expect" on Plan a Visit — 2026-10-19
 
 ## Phase 2 — Build V1
 - [blocked] D3 online giving — leadership comparing (incl. Venmo),
@@ -98,6 +94,9 @@ their phase closes.
   `docs/README.md`)
 
 ## Proposed (not yet agreed)
+- **Leadership team one-liner** on About: what the team does, like
+  the Deacons note; wording from the pastor or team. 5 min. (Claude,
+  2026-12-05)
 - **Search-engine "church card" data** — add a hidden block to the
   layout that tells Google, in its own format (schema.org `Church`),
   the name, address, and service times, all read from `_data/`. About

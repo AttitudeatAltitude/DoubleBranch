@@ -192,3 +192,10 @@ explicit dated note.
   leadership = a one-color version (Claude's other design notes
   dropped); after approval, a short "Our logo" note on About. Creek
   reading held back until the name's origin is confirmed.
+
+## 2026-12-05 — About lists pastor, deacons and leadership team only
+- Kevin: remove Sunday school and ministry leaders from About; keep
+  the pastor and both deacons; add a "Leadership team" group: John
+  Marshall, Curt Leming, Sam Abbott. Why: not recorded (Kevin's call).
+  Ministries stay on Events & Ministries without names. Reopen if
+  leadership wants ministry leaders named again.

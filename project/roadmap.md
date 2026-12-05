@@ -24,7 +24,7 @@ deferred with `[TBD]`.
 ## Phase 2 — Build V1 — NOT STARTED (skeleton built early)
 Pages (D5, decided): Home · Plan a Visit (what to expect, service
 times, map, parking/kids/dress) · About (beliefs; pastor, deacons,
-ministry leaders) · Sermons (link/embed Facebook) · Events & Ministries
+leadership team) · Sermons (link/embed Facebook) · Events & Ministries
 · Give · Contact.
 D3 online giving decided and wired into Give.
 Exit when: all pages built from `church/`, pass the phone visitor test,

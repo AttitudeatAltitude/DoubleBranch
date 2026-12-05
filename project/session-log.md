@@ -396,3 +396,14 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   390 px, no overflow. Leader blurbs now 4 of 9.
 - Suggestion: Ruth Bosco's blurb could be asked for alongside Danny's
   if they're family — one conversation instead of two. Proposed.
+
+## 2026-12-05
+- About: Ministry leaders group replaced by Leadership team (John
+  Marshall, Curt Leming, Sam Abbott); pastor and deacons unchanged.
+  Events page's "meet the people who lead each ministry" link
+  removed. Checked at 390 and 1200 px, no overflow. Blurbs now
+  3 of 6 (Danny, Johnny, Curt).
+- Suggestion: one short line under "Leadership team" saying what the
+  team does (as the Deacons group has), in words the pastor or team
+  supplies — 5 min, tells visitors why these names are listed.
+  Proposed.

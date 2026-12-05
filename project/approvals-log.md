@@ -67,3 +67,14 @@ that wasn't relayed.
   square crop, metadata stripped). Wife and children not named.
 - Pre-launch, so it merges (publish gate not active). Covered by the
   full-site review before launch.
+
+## 2026-12-05 — About: leadership team
+- Kevin approved, as designated approver: "Leadership team" group on
+  docs/about.html naming John Marshall, Curt Leming and Sam Abbott
+  (Sam's name new on the site). Removed: Ministry leaders group
+  (Kevin Webster Jr., Ruth Bosco, Melody Cook, Kim Standridge; John
+  and the Lemings re-listed). Curt's card keeps the approved Leming
+  couple blurb and photo unchanged pending Kevin's call.
+  docs/assets/img/webster.jpg removed (unused). Events & Ministries
+  line pointing to ministry leaders on About removed.
+- Pre-launch, so it merges (publish gate not active).

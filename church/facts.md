@@ -11,8 +11,7 @@ site.
   confirmed (Kevin, 2026-11-28: "18670 not 18650"). Earlier tries:
   18670 County Road E1340 (didn't populate properly), 18650 (wrong)
 - Map pin: 35.073058, -94.588978 — confirmed (Kevin, 2026-10-19).
-  Google misplaces the address (18670: far down the road; 18650: the
-  house next door), so the site's Directions links use this pin
+  Google misplaces the address, so Directions links use this pin
 - Directions: no clear landmark. Heading north: church on the left,
   just around the bend. Heading west: on the right, just before the
   bend — confirmed (Kevin, 2026-10-19)
@@ -60,13 +59,14 @@ approved at the Nov 8 meeting (approvals-log.md). Spelling as Kevin gave it.
 - Deacons: Danny Bosco, Johnny Baker — blurbs + photos on site
   (12-01/02; Johnny's family named with OK)
 - Youth leader: John Marshall
-- Men's Sunday school: Kevin Webster Jr. — blurb + photo on site
+- Men's Sunday school: Kevin Webster Jr.
 - Women's Sunday school: Ruth Bosco
-- Adult Sunday school: Curt and Noveta Leming — blurb + photo on
-  site (Kevin relayed, 2026-12-01; approvals-log.md)
+- Adult Sunday school: Curt and Noveta Leming (blurb + photo on
+  Curt's card)
 - Nursery and children's church: Melody Cook
-- Golden Days (seniors): Kim Standridge — name approved (Kevin,
-  2026-12-01)
+- Golden Days (seniors): Kim Standridge (Kevin, 2026-12-01)
+- Leadership team: John Marshall, Curt Leming, Sam Abbott —
+  confirmed (Kevin, 2026-12-05); About shows pastor, deacons, team only
 - Blurbs and photos: each person's OK still needed
 
 ## Online presence
