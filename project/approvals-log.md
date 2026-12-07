@@ -102,3 +102,10 @@ that wasn't relayed.
   leader" (Kevin). Wife Shannon named, as in his own bio.
   docs/assets/img/marshall.jpg (400 px square, metadata stripped).
 - Pre-launch, so it merges (publish gate not active).
+
+## 2026-12-07 — Pastor and John Marshall blurbs in third person
+- Kevin approved, as designated approver: third-person rewording of
+  Travis Cook's and John Marshall's blurbs on docs/about.html (Kevin
+  asked for all leader blurbs in third person). John's second sentence
+  clarified to "help them grow in a deeper relationship with Him".
+  Kevin was shown the exact text in chat before approving.
