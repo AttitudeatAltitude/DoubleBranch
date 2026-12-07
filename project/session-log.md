@@ -440,3 +440,6 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   third person (Danny, Johnny, Curt). Proposed: leave as sent — each is
   the person's own words — unless Kevin prefers one voice (5 min to
   convert, but each person would need to OK the reworded version).
+- Kevin asked: all leader blurbs in third person. Travis and John
+  reworded (others already third person); held on the session branch
+  for Kevin's approval, not merged.
