@@ -94,3 +94,11 @@ that wasn't relayed.
   to About). Leadership-team note on docs/about.html summarizing bylaws
   section C (Claude's wording). Pre-launch, so it merges; covered by
   the full-site review before launch.
+
+## 2026-12-07 — John Marshall: blurb and photo
+- Kevin sent John's bio (first person, as sent; comma added after
+  "Marshall") and a studio headshot; consent per the standing entry of
+  2026-12-01. Applied: docs/about.html, role "Leadership team · Youth
+  leader" (Kevin). Wife Shannon named, as in his own bio.
+  docs/assets/img/marshall.jpg (400 px square, metadata stripped).
+- Pre-launch, so it merges (publish gate not active).

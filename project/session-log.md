@@ -433,3 +433,10 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   git history (~16 MB); removing them from history would need a
   force-push, which the repo forbids.
 - All checked at 390 and 1200 px, no overflow.
+- John Marshall blurb + photo on About; role shows both leadership
+  team and youth leader. Blurbs now 5 of 6; Sam Abbott remaining.
+  Checked at 390 and 1200 px, no overflow.
+- Suggestion: the leader blurbs now mix first person (Travis, John) and
+  third person (Danny, Johnny, Curt). Proposed: leave as sent — each is
+  the person's own words — unless Kevin prefers one voice (5 min to
+  convert, but each person would need to OK the reworded version).

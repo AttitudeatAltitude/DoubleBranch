@@ -152,3 +152,6 @@ is kept (never this repo) · files it fed.
 - Bylaws, "DBBC_By_Laws_-_Draft_5.15.25.docx" — Kevin, in chat, re-sent
   for the leadership-team section; original kept in chat only, not
   committed — fed beliefs.md (Leadership team), docs/about.html.
+- John Marshall bio + headshot (8183075942241985521.jpeg) — Kevin, in
+  chat; original kept in chat only, not committed — fed facts.md,
+  docs/about.html; web crop in docs/assets/img/marshall.jpg.

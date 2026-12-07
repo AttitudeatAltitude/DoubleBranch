@@ -26,7 +26,7 @@ their phase closes.
   computer: Kevin to send; Claude sizes it — Kevin / a member
 - [done] Leader names on About — Nov 8; regrouped 2026-12-05
 - [doing] About blurbs, 1–2 sentences, each person's OK. On site:
-  Travis, Danny, Johnny, Curt. Waiting: John Marshall, Sam Abbott — Kevin
+  Travis, Danny, Johnny, Curt, John Marshall. Waiting: Sam Abbott — Kevin
 - [done] Leadership team one-liner on About, from bylaws section C —
   2026-12-07
 - [done] Exact map pin; Directions links use it — Claude, 2026-10-19

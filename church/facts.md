@@ -58,7 +58,7 @@ approved at the Nov 8 meeting (approvals-log.md). Spelling as Kevin gave it.
   (unnamed) — confirmed (his bio via Kevin, 2026-12-07); bio + photo on About
 - Deacons: Danny Bosco, Johnny Baker — blurbs + photos on site
   (12-01/02; Johnny's family named with OK)
-- Youth leader: John Marshall
+- Youth leader: John Marshall (also leadership team); bio + photo on About
 - Men's Sunday school: Kevin Webster Jr.
 - Women's Sunday school: Ruth Bosco
 - Adult Sunday school: Curt and Noveta Leming (blurb + photo on
@@ -67,7 +67,6 @@ approved at the Nov 8 meeting (approvals-log.md). Spelling as Kevin gave it.
 - Golden Days (seniors): Kim Standridge (Kevin, 2026-12-01)
 - Leadership team: John Marshall, Curt Leming, Sam Abbott —
   confirmed (Kevin, 2026-12-05); About shows pastor, deacons, team only
-- Blurbs and photos: each person's OK still needed
 
 ## Online presence
 - Facebook: a private group, used for live sermon broadcast — not
