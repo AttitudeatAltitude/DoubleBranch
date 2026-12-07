@@ -78,3 +78,12 @@ that wasn't relayed.
   docs/assets/img/webster.jpg removed (unused). Events & Ministries
   line pointing to ministry leaders on About removed.
 - Pre-launch, so it merges (publish gate not active).
+
+## 2026-12-07 — Pastor Travis Cook: bio and photo
+- Kevin sent the pastor's bio (first person, his words) and a headshot;
+  consent per the standing entry of 2026-12-01. Applied:
+  docs/about.html, commas added after "Hello", "Cook", "children";
+  wording otherwise as sent. docs/assets/img/cook-travis.jpg (440×550,
+  4:5 crop, metadata stripped). Wife Melody named (already public as
+  children's church lead); children not named.
+- Pre-launch, so it merges (publish gate not active).

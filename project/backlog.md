@@ -18,14 +18,14 @@ their phase closes.
   — Monday (usually 6:30 PM, calendar) and youth (6/7 PM) times done
   2026-11-28; events live in the calendar. Golden Days: events only,
   Kim Standridge leads (name OK 2026-12-01)
-- [todo] Pastor bio + photo, with permission to publish — Kevin → pastor
+- [done] Pastor bio + photo on About — Kevin, 2026-12-07
 - [todo] **Building photos**: road sign, front, entrance, empty
   sanctuary; no people. Exterior early/late sun or bright overcast;
   sanctuary mid-morning, lights on. One good photo is on the church
   computer: Kevin to send; Claude sizes it — Kevin / a member
 - [done] Leader names on About — Nov 8; regrouped 2026-12-05
 - [doing] About blurbs, 1–2 sentences, each person's OK. On site:
-  Danny, Johnny, Curt. Waiting: pastor, John Marshall, Sam Abbott — Kevin
+  Travis, Danny, Johnny, Curt. Waiting: John Marshall, Sam Abbott — Kevin
 - [blocked] Leadership team one-liner on About from the bylaws (agreed
   12-05) — Kevin to re-send bylaws or paste that section
 - [done] Exact map pin; Directions links use it — Claude, 2026-10-19
@@ -52,8 +52,6 @@ their phase closes.
   changed, re-theme to navy/gold and add "Our logo" note on About if
   approved — Kevin / Claude
 - [todo] Fill page copy as church/ facts are confirmed — Claude
-- [todo] **~80% of V1 ready for leadership's Nov 8 meeting** — Claude
-  (copy) / Kevin (facts, photos)
 - [done] Tracker board for Kevin (private artifact) — Claude,
   2026-10-19; sync steps in project/CLAUDE.md
 - [done] Preview link live: https://attitudeataltitude.github.io/DoubleBranch/
@@ -111,3 +109,5 @@ their phase closes.
   camera bought; sound fixed, NDI not yet. Detail in church/media.md;
   D8 closed: camera bought, streaming to start mid-Dec. (Kevin,
   2026-11-15)
+- **"Meet Pastor Travis" card on Plan a Visit** — photo, one line,
+  link to About. 10 min. (Claude, 2026-12-07)

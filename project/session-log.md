@@ -411,3 +411,15 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   Bylaws original was never committed (sources-log 2026-12-01) and
   the team section wasn't distilled; asked Kevin to re-send it.
   Curt's blurb stays; removal reason recorded in decisions-log.
+
+## 2026-12-07
+- Pastor's bio + photo on About (pastor card: 220 px 4:5 portrait, new
+  .portrait CSS). Built with Jekyll 3.10.0; checked at 390 and 1200 px,
+  no overflow. Blurbs now 4 of 6; waiting John Marshall, Sam Abbott.
+- Found: two Python wheels (numpy ~16 MB, potracer) committed at repo
+  root, left from the logo trace (2026-12-01). Binaries in history are
+  permanent; raised with Kevin rather than removed unasked.
+- Suggestion: with the pastor's photo in, add a small "Meet Pastor
+  Travis" card on Plan a Visit (photo + one line + link to About) —
+  10 min; a known face lowers the barrier for first-time visitors.
+  Proposed.

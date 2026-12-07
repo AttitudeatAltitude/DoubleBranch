@@ -8,8 +8,7 @@ site.
 - Name: Double Branch Baptist Church — confirmed (Kevin, 2026-10-19)
 - City: Poteau, Oklahoma — confirmed (Kevin, 2026-10-19)
 - Street address: 18670 Old Highway 112, Poteau, OK 74953 —
-  confirmed (Kevin, 2026-11-28: "18670 not 18650"). Earlier tries:
-  18670 County Road E1340 (didn't populate properly), 18650 (wrong)
+  confirmed (Kevin, 2026-11-28; not 18650 or County Road E1340)
 - Map pin: 35.073058, -94.588978 — confirmed (Kevin, 2026-10-19).
   Google misplaces the address, so Directions links use this pin
 - Directions: no clear landmark. Heading north: church on the left,
@@ -55,7 +54,8 @@ site.
 ## People (public-approved only)
 Leaders' names approved for publication — per Kevin, leadership
 approved at the Nov 8 meeting (approvals-log.md). Spelling as Kevin gave it.
-- Pastor: Travis Cook. Bio/photo: need his OK
+- Pastor: Travis Cook, since 2014; wife Melody; four grown children
+  (unnamed) — confirmed (his bio via Kevin, 2026-12-07); bio + photo on About
 - Deacons: Danny Bosco, Johnny Baker — blurbs + photos on site
   (12-01/02; Johnny's family named with OK)
 - Youth leader: John Marshall

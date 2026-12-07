@@ -144,3 +144,8 @@ is kept (never this repo) · files it fed.
 - Danny Bosco bio + headshot (IMG_6658.jpeg) — Kevin, in chat;
   original kept in the chat only, not committed — fed facts.md,
   docs/about.html; web crop in docs/assets/img/bosco-danny.jpg.
+
+## 2026-12-07
+- Pastor Travis Cook bio + headshot (IMG_4357.jpeg) — Kevin, in chat;
+  original kept in the chat only, not committed — fed facts.md,
+  docs/about.html; web crop in docs/assets/img/cook-travis.jpg.
