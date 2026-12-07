@@ -423,3 +423,13 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   Travis" card on Plan a Visit (photo + one line + link to About) —
   10 min; a known face lowers the barrier for first-time visitors.
   Proposed.
+- Kevin agreed: "Meet Pastor Travis" card on Plan a Visit (96 px photo,
+  one line, link to About#leaders), above Common questions.
+- Bylaws draft 5.15.25 (.docx) received again; section C (Leadership
+  team: pastor, deacons, chosen men; 10 duties) distilled to
+  beliefs.md. About "Leadership team" now has a one-line note
+  summarizing it (Claude's wording, like the Deacons line).
+- Removed the two .whl files at repo root (Kevin asked). They stay in
+  git history (~16 MB); removing them from history would need a
+  force-push, which the repo forbids.
+- All checked at 390 and 1200 px, no overflow.

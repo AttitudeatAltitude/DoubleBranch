@@ -87,3 +87,10 @@ that wasn't relayed.
   4:5 crop, metadata stripped). Wife Melody named (already public as
   children's church lead); children not named.
 - Pre-launch, so it merges (publish gate not active).
+
+## 2026-12-07 — Plan a Visit pastor card; About leadership-team line
+- Kevin approved, as designated approver: "Meet Pastor Travis" card on
+  docs/visit.html (photo, "has served as our pastor since 2014", link
+  to About). Leadership-team note on docs/about.html summarizing bylaws
+  section C (Claude's wording). Pre-launch, so it merges; covered by
+  the full-site review before launch.

@@ -18,7 +18,8 @@ their phase closes.
   — Monday (usually 6:30 PM, calendar) and youth (6/7 PM) times done
   2026-11-28; events live in the calendar. Golden Days: events only,
   Kim Standridge leads (name OK 2026-12-01)
-- [done] Pastor bio + photo on About — Kevin, 2026-12-07
+- [done] Pastor bio + photo on About; "Meet Pastor Travis" card on
+  Plan a Visit (Kevin agreed) — 2026-12-07
 - [todo] **Building photos**: road sign, front, entrance, empty
   sanctuary; no people. Exterior early/late sun or bright overcast;
   sanctuary mid-morning, lights on. One good photo is on the church
@@ -26,8 +27,8 @@ their phase closes.
 - [done] Leader names on About — Nov 8; regrouped 2026-12-05
 - [doing] About blurbs, 1–2 sentences, each person's OK. On site:
   Travis, Danny, Johnny, Curt. Waiting: John Marshall, Sam Abbott — Kevin
-- [blocked] Leadership team one-liner on About from the bylaws (agreed
-  12-05) — Kevin to re-send bylaws or paste that section
+- [done] Leadership team one-liner on About, from bylaws section C —
+  2026-12-07
 - [done] Exact map pin; Directions links use it — Claude, 2026-10-19
 - [done] Street number 18670 Old Highway 112 on the site — Kevin,
   2026-11-28
@@ -109,5 +110,3 @@ their phase closes.
   camera bought; sound fixed, NDI not yet. Detail in church/media.md;
   D8 closed: camera bought, streaming to start mid-Dec. (Kevin,
   2026-11-15)
-- **"Meet Pastor Travis" card on Plan a Visit** — photo, one line,
-  link to About. 10 min. (Claude, 2026-12-07)

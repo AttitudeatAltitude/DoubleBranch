@@ -21,6 +21,18 @@ paraphrase doctrine (church/CLAUDE.md).
 2. Each member has an equal vote in properly called church meetings.
 3. Final authority rests with the majority vote of the members.
 
+## Leadership team (bylaws, Officers, section C)
+- Members: the pastor, the deacons, and qualified men chosen by the
+  pastor and deacons — confirmed (bylaws draft 5.15.25, via Kevin
+  2026-12-07).
+- Duties (10, summarized): support unity and love (John 13:34–35);
+  discern mission and purposes; planning; oversee programs and
+  services; select, support and if necessary replace ministry leaders,
+  and plan succession; financial oversight; adequate resources; legal
+  and ethical integrity; recruit and assess committee members; the
+  church's witness and reputation.
+- About shows a one-line summary under "Leadership team" (2026-12-07).
+
 ## Ordinances (bylaws)
 - Baptism (by immersion) and the Lord's Supper, typically quarterly.
   Kevin chose not to put these on the site beyond the doctrine text

@@ -209,6 +209,9 @@ address { font-style: normal; }
 .role { color: var(--ink-soft); font-weight: 600; margin-bottom: .5rem; }
 .leader { display: grid; grid-template-columns: 96px 1fr; gap: 1rem; align-items: start; }
 .leader h3 { margin-bottom: .1rem; }
+.meet-pastor { max-width: 40rem; }
+.meet-pastor h2 { margin-top: 0; }
+.avatar[src$="cook-travis.jpg"] { object-position: center 20%; }
 .avatar-placeholder {
   width: 96px; height: 96px; border-radius: 50%;
   border: 2px dashed var(--tbd-line); background: var(--tbd-bg);
