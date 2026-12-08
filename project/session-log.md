@@ -446,3 +446,5 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - Sam Abbott blurb (rewritten to third person) + photo cropped to Sam
   only from a family portrait (excludes a young woman who may be a
   minor, and DeLaun). Held on the session branch for Kevin's approval.
+- Kevin: the daughter in Sam's photo is an adult and OK to show. Photo
+  re-cropped to all three; still held for Kevin's approval.
