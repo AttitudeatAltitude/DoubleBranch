@@ -443,3 +443,6 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - Kevin asked: all leader blurbs in third person. Travis and John
   reworded (others already third person); held on the session branch
   for Kevin's approval, not merged.
+- Sam Abbott blurb (rewritten to third person) + photo cropped to Sam
+  only from a family portrait (excludes a young woman who may be a
+  minor, and DeLaun). Held on the session branch for Kevin's approval.
