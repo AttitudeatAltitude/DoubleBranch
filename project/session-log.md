@@ -457,3 +457,7 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - Suggestion: use the aerial photo as an Open Graph image so links
   shared on Facebook or by text show the church instead of a blank
   card — 10 min, one line in the layout. Proposed.
+- Kevin approved: Home welcome (the "church family" alternative), Men's
+  fuller description, and the aerial photo as share preview (og:image;
+  URL from site.github.url, so it follows the domain at launch).
+  Retreat mention and photo credit still open.

@@ -10,6 +10,18 @@
   {%- endif %}
   <title>{% if page.url == "/" %}{{ church.name }}{% else %}{{ page.title }} | {{ church.name }}{% endif %}</title>
   <meta name="description" content="{{ page.description }}">
+  {%- comment %} Link preview for Facebook, texts, etc. site.github.url is filled in by GitHub Pages (and follows the domain once one is connected). {% endcomment %}
+  {%- assign base = site.github.url | default: site.url %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ church.name }}">
+  <meta property="og:title" content="{% if page.url == "/" %}{{ church.name }}{% else %}{{ page.title }} | {{ church.name }}{% endif %}">
+  <meta property="og:description" content="{{ page.description }}">
+  <meta property="og:url" content="{{ base }}{{ page.url }}">
+  <meta property="og:image" content="{{ base }}/assets/img/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Aerial view of Double Branch Baptist Church and its grounds">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/css/style.css">

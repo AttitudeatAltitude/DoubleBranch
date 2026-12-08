@@ -125,3 +125,13 @@ that wasn't relayed.
   no identifiable people. On docs/visit.html above the pastor card,
   docs/assets/img/church-aerial.jpg (1400 px, 234 KB). Photographer
   unknown (asked Kevin). Pre-launch, so it merges.
+
+## 2026-12-07 — Home welcome; Men's ministry; share preview image
+- Kevin approved, as designated approver: Home welcome "We're a church
+  family that loves Jesus and loves people…" (the alternative of the
+  second round; Claude's wording) on docs/index.html; Men's ministry
+  description (fuller second draft, incl. Proverbs 27:17 and the Men's
+  calendar) in docs/_data/ministries.yml — Kevin: "good as a draft",
+  may be revised later; aerial photo as link-share preview
+  (docs/assets/img/share.jpg, og tags in _layouts/default.html).
+  Pre-launch, so it merges.
