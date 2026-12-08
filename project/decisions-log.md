@@ -215,3 +215,9 @@ explicit dated note.
 - Reopen if: leadership asks for changes at that review.
 - Also per Kevin: BF&M Articles XVI–XVII left alone for now; online
   giving and church history stay [TBD]; building photo coming soon.
+
+## 2026-12-07 — Men's ministry description: no retreat mention
+- Decision (Kevin): the Men's description doesn't mention the spring
+  men's retreat.
+- Why: Kevin's call; the retreat is still being planned.
+- Reopen if: Kevin wants a public mention once the retreat is set.

@@ -11,7 +11,8 @@ stream runs ahead of phase (Kevin's priority, 2026-11-15).
    should show.
 2. **Dec 13 leadership meeting**: logo decision; show the whole site
    (About wording reviewed there); D3 giving (EIN, bank account first).
-3. **Photo credit** for the aerial photo: who took it? (unknown)
+3. **Aerial photo**: confirm who took it (believed a church member)
+   and that they're OK with it on the site — Kevin, before launch.
 4. **Launch prep**: domain bought?; Google Business Profile started?;
    live stream ~mid-Dec (NDI camera still black).
 

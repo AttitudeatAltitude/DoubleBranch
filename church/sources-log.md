@@ -161,3 +161,5 @@ is kept (never this repo) · files it fed.
 - Aerial church photo (IMG_6734.jpeg) — Kevin, in chat; original kept
   in chat only — web copy docs/assets/img/church-aerial.jpg.
   Photographer: unknown (2026-12-07).
+- Aerial photo, photographer: believed to be a church member, not
+  confirmed (Kevin, 2026-12-07). No credit shown on the site for now.
