@@ -6,13 +6,17 @@ OVERWRITE — budget 250 words.
 2027 (~3.5 weeks); Kevin approves content for the team (D6). Live
 stream runs ahead of phase (Kevin's priority, 2026-11-15).
 
-1. **Dec 13 leadership meeting**: logo decision; pastor review of the
-   three About drafts; D3 giving (EIN, bank account first).
-2. **Content gaps**: church history / name origin; BF&M Articles
-   XVI–XVII; building photo from the church computer.
-3. **Launch prep**: domain bought?; Google Business Profile started?;
+1. **Kevin approves drafts**: Home welcome; Men's and Women's ministry
+   descriptions (held on the session branch, 2026-12-07).
+2. **Dec 13 leadership meeting**: logo decision; show the whole site
+   (About wording reviewed there); D3 giving (EIN, bank account first).
+3. **Building photo** from Kevin (coming soon); Claude sizes it.
+4. **Launch prep**: domain bought?; Google Business Profile started?;
    live stream ~mid-Dec (NDI camera still black).
 
-Leadership list (Dec 13): logo; pastor review of About drafts; D3
-giving (EIN, bank account); giving statements?; full 1963 BF&M copy;
-bylaws typos; CCLI licence held?
+Left [TBD] on purpose (Kevin, 2026-12-07): online giving, church
+history, BF&M Articles XVI–XVII.
+
+Leadership list (Dec 13): logo; full-site walk-through; D3 giving (EIN,
+bank account); giving statements?; full 1963 BF&M copy; bylaws typos;
+CCLI licence held?

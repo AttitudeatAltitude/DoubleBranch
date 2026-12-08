@@ -12,8 +12,8 @@ their phase closes.
   mission statement exists; dropped for now (Kevin, 2026-12-01)
 - [todo] Church history for About, incl. where the name "Double
   Branch" comes from (two creeks?) — ask an older member — Kevin
-- [todo] Pastor reviews About drafts (intro, beliefs summary, how
-  we're led); remove draft tags once OK'd — Kevin → pastor
+- [done] About draft tags removed (Kevin, 2026-12-07); leadership
+  reviews the wording in the full-site review
 - [doing] List ministries + recurring events with times and contact role
   — Monday (usually 6:30 PM, calendar) and youth (6/7 PM) times done
   2026-11-28; events live in the calendar. Golden Days: events only,

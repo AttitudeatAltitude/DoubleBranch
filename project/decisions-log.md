@@ -205,3 +205,13 @@ explicit dated note.
   roles change as people come and go; pastor, deacons and leadership
   team change less often. Curt's card keeps the Leming couple blurb
   and photo as approved (Kevin). Reopen as above.
+
+## 2026-12-07 — About drafts untagged; leadership reviews at full-site review
+- Decision (Kevin): remove the "Draft: awaiting the pastor's review"
+  tags from About (intro, beliefs summary, "How our church is led").
+  Leadership will review and finalize them when Kevin shows them the
+  whole site, not as a separate pastor review.
+- Why: one review sitting instead of two; launch is ~3.5 weeks out.
+- Reopen if: leadership asks for changes at that review.
+- Also per Kevin: BF&M Articles XVI–XVII left alone for now; online
+  giving and church history stay [TBD]; building photo coming soon.

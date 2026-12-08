@@ -448,3 +448,6 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   minor, and DeLaun). Held on the session branch for Kevin's approval.
 - Kevin: the daughter in Sam's photo is an adult and OK to show. Photo
   re-cropped to all three; still held for Kevin's approval.
+- Kevin: About draft tags removed (leadership reviews at the site
+  walk-through). Drafted Home welcome and Men's/Women's ministry
+  descriptions for Kevin's approval (held on branch).

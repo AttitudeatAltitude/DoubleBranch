@@ -12,8 +12,9 @@ paraphrase doctrine (church/CLAUDE.md).
 - The church's PDF has Articles I–XV only; the 1963 statement also has
   XVI (Peace and War) and XVII (Religious Liberty). Missing from our
   copy; not added (need a complete copy from the church).
-- The About page's 7-point summary and intro are Claude drafts, marked
-  for the pastor's review (Kevin, 2026-12-01).
+- The About page's 7-point summary, intro and "How we're led" are
+  Claude's wording; draft tags removed (Kevin, 2026-12-07). Leadership
+  reviews them in the full-site review before launch.
 
 ## Foundational principles (bylaws preamble)
 1. The church belongs to Christ; members are stewards of its resources,

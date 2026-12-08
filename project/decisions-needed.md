@@ -25,8 +25,6 @@ Recommendation: first confirm EIN + church bank account; then Zeffy
 charity profile. Fallback until chosen: give in person or by mail.
 
 ## Bylaws follow-ups — leadership (raised 2026-12-01)
-- Pastor: review the About drafts (intro, 7-point beliefs summary,
-  "How our church is led"). Recommendation: approve or mark edits.
 - Complete copy of the Baptist Faith and Message 1963: ours stops at
   Article XV (missing XVI Peace and War, XVII Religious Liberty).
 - Treasurer: are year-end giving statements sent? If yes, say so on
