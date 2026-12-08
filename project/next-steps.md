@@ -8,10 +8,9 @@ stream runs ahead of phase (Kevin's priority, 2026-11-15).
 
 1. **Dec 13 leadership meeting**: logo decision; pastor review of the
    three About drafts; D3 giving (EIN, bank account first).
-2. **Blurb**: Sam Abbott — the last one on About.
-3. **Content gaps**: church history / name origin; BF&M Articles
+2. **Content gaps**: church history / name origin; BF&M Articles
    XVI–XVII; building photo from the church computer.
-4. **Launch prep**: domain bought?; Google Business Profile started?;
+3. **Launch prep**: domain bought?; Google Business Profile started?;
    live stream ~mid-Dec (NDI camera still black).
 
 Leadership list (Dec 13): logo; pastor review of About drafts; D3

@@ -109,3 +109,11 @@ that wasn't relayed.
   asked for all leader blurbs in third person). John's second sentence
   clarified to "help them grow in a deeper relationship with Him".
   Kevin was shown the exact text in chat before approving.
+
+## 2026-12-07 — Sam Abbott: blurb and photo
+- Kevin approved, as designated approver: "Sam and DeLaun have been
+  part of Double Branch for 11 years and married for 19." (third-person
+  rewrite of Sam's own words) and a family photo of Sam, DeLaun and
+  their daughter. Kevin confirmed the daughter is an adult and her
+  picture is allowable. docs/assets/img/abbott.jpg (400 px square,
+  metadata stripped). Pre-launch, so it merges.

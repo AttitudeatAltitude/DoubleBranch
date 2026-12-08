@@ -155,3 +155,6 @@ is kept (never this repo) · files it fed.
 - John Marshall bio + headshot (8183075942241985521.jpeg) — Kevin, in
   chat; original kept in chat only, not committed — fed facts.md,
   docs/about.html; web crop in docs/assets/img/marshall.jpg.
+- Sam Abbott bio + family photo (IMG_1011.jpeg) — Kevin, in chat;
+  original kept in chat only, not committed — fed facts.md,
+  docs/about.html; web crop in docs/assets/img/abbott.jpg.
