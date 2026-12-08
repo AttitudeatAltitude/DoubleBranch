@@ -210,6 +210,9 @@ address { font-style: normal; }
 .leader { display: grid; grid-template-columns: 96px 1fr; gap: 1rem; align-items: start; }
 .leader h3 { margin-bottom: .1rem; }
 .meet-pastor { max-width: 40rem; }
+.wide-photo { margin: 0; }
+.wide-photo img { width: 100%; height: auto; border-radius: var(--radius); display: block; }
+.wide-photo figcaption { font-size: .9rem; color: var(--ink-soft); margin-top: .5rem; }
 .meet-pastor h2 { margin-top: 0; }
 .avatar[src$="cook-travis.jpg"] { object-position: center 20%; }
 .avatar-placeholder {
