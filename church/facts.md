@@ -65,7 +65,7 @@ approved at the Nov 8 meeting (approvals-log.md). Spelling as Kevin gave it.
   Curt's card)
 - Nursery and children's church: Melody Cook
 - Golden Days (seniors): Kim Standridge (Kevin, 2026-12-01)
-- Leadership team: John Marshall, Curt Leming, Sam Abbott (wife DeLaun) —
+- Leadership team: John Marshall, Curt Leming, Sam Abbott —
   confirmed (Kevin, 2026-12-05); About shows pastor, deacons, team only
 
 ## Online presence
