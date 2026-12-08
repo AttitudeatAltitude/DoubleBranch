@@ -20,10 +20,8 @@ their phase closes.
   Kim Standridge leads (name OK 2026-12-01)
 - [done] Pastor bio + photo on About; "Meet Pastor Travis" card on
   Plan a Visit (Kevin agreed) — 2026-12-07
-- [todo] **Building photos**: road sign, front, entrance, empty
-  sanctuary; no people. Exterior early/late sun or bright overcast;
-  sanctuary mid-morning, lights on. One good photo is on the church
-  computer: Kevin to send; Claude sizes it — Kevin / a member
+- [done] Aerial building photo on Plan a Visit — Kevin, 2026-12-07.
+  Road sign / entrance / sanctuary shots still welcome
 - [done] Leader names on About — Nov 8; regrouped 2026-12-05
 - [done] About blurbs, 1–2 sentences, each person's OK. On site:
   all six done (Sam Abbott 2026-12-07)
@@ -110,3 +108,5 @@ their phase closes.
   camera bought; sound fixed, NDI not yet. Detail in church/media.md;
   D8 closed: camera bought, streaming to start mid-Dec. (Kevin,
   2026-11-15)
+- **Share preview image** — aerial photo as the og:image so shared
+  links show the church. 10 min. (Claude, 2026-12-07)

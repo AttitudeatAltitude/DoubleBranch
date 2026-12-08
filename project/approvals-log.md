@@ -117,3 +117,11 @@ that wasn't relayed.
   their daughter. Kevin confirmed the daughter is an adult and her
   picture is allowable. docs/assets/img/abbott.jpg (400 px square,
   metadata stripped). Pre-launch, so it merges.
+
+## 2026-12-07 — Women's ministry description; aerial building photo
+- Kevin approved, as designated approver ("seems fine"): Women's
+  ministry description in docs/_data/ministries.yml (Claude's draft).
+- Aerial photo of the church and grounds sent by Kevin for the site;
+  no identifiable people. On docs/visit.html above the pastor card,
+  docs/assets/img/church-aerial.jpg (1400 px, 234 KB). Photographer
+  unknown (asked Kevin). Pre-launch, so it merges.

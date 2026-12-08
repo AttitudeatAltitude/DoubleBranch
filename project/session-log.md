@@ -451,3 +451,9 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - Kevin: About draft tags removed (leadership reviews at the site
   walk-through). Drafted Home welcome and Men's/Women's ministry
   descriptions for Kevin's approval (held on branch).
+- Kevin: Women's description fine (published); aerial building photo
+  added to Plan a Visit; Home welcome rejected ("try again"); Men's
+  "needs more". Redrafted both, held for approval.
+- Suggestion: use the aerial photo as an Open Graph image so links
+  shared on Facebook or by text show the church instead of a blank
+  card — 10 min, one line in the layout. Proposed.

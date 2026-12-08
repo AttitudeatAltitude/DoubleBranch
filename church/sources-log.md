@@ -158,3 +158,6 @@ is kept (never this repo) · files it fed.
 - Sam Abbott bio + family photo (IMG_1011.jpeg) — Kevin, in chat;
   original kept in chat only, not committed — fed facts.md,
   docs/about.html; web crop in docs/assets/img/abbott.jpg.
+- Aerial church photo (IMG_6734.jpeg) — Kevin, in chat; original kept
+  in chat only — web copy docs/assets/img/church-aerial.jpg.
+  Photographer: unknown (2026-12-07).
