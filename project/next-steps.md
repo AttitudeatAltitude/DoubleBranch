@@ -18,7 +18,8 @@ stream runs ahead of phase (Kevin's priority, 2026-11-15).
 5. **Resume here: camera presets** (started 2026-12-09, unfinished).
    Confirm camera is in its final mount spot first; auto-tracking off;
    1 = pulpit waist-up, 2 = whole platform stopping before the front
-   pew, 3 optional. Remote button labels unknown: ask Kevin. Fallback:
+   pew, 3 optional. Remote (photo 2026-12-09): CAMERA SELECT 1, PRESET+n saves,
+   n recalls, RESET+n clears, [AI] = tracking, avoid L/R SET. Fallback:
    PTZ/preset panel on http://192.168.1.250. Then hide the USB source
    in OBS and run an unlisted test stream.
 
