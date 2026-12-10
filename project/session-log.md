@@ -461,3 +461,14 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   fuller description, and the aerial photo as share preview (og:image;
   URL from site.github.url, so it follows the domain at launch).
   Retreat mention and photo credit still open.
+
+## 2026-12-09
+- On site with Kevin: fixed the black NDI camera feed. Camera showed
+  192.168.0.206 (fixed; menu can't edit it), PC 192.168.1.125; ping
+  failed. PC set temporarily to 192.168.0.100 to reach the camera's web
+  page, camera set to static 192.168.1.250 /24 gw 192.168.1.1, PC back
+  to DHCP. Ping OK; OBS restarted; "UHD CAMERA (NDI HX2)" listed and
+  the picture works. Detail in church/media.md.
+- Suggestion: reserve 192.168.1.250 for the camera in the router (or
+  confirm it's outside the DHCP range) so no other device is ever
+  handed that address. Proposed.

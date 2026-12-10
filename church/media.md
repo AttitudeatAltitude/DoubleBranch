@@ -15,14 +15,12 @@ STATE — budget 600 words.
 - Soundboard: **Zoom LiveTrak L-20** (Kevin, 2026-10-19). Records to SD card
   (20 channels + stereo mix, WAV 44.1/48/96 kHz, 16/24-bit) and works as
   a USB audio interface (retailer spec listings, 2026-10-19). SD-card
-  recording means no computer needed — $0 path, plus ~$10 SD card if
-  none. Steps in audio-guide.md.
+  recording needs no computer. Steps in audio-guide.md.
 - Computer at the board: Windows 11 PC by the soundboard (Kevin,
-  2026-11-15; replaces "no computer", 2026-10-19).
-- Internet at the church: ~99 Mbps upload, 3 runs, board PC on cable
-  (Kevin via app, Sun 2026-11-15 ~5:27 PM, before the 6 PM service —
-  not under service load; margin makes 1080p safe).
-- Board PC: Intel i5-8265U (2018 laptop CPU), 8 GB RAM, UHD 620 (has
+  2026-11-15).
+- Internet: ~99 Mbps upload, 3 runs, board PC on cable (Kevin via app,
+  2026-11-15, before a service, not under load); ample for 1080p.
+- Board PC: Intel i5-8265U (2018 laptop), 8 GB RAM, UHD 620 (has
   QuickSync); wired port, free USB (Kevin via app, 2026-11-15).
 - Publish to YouTube: live services and past sermons; the Sermons page
   embeds the latest/live one (Kevin chose D7 A, 2026-10-21; leadership
@@ -61,13 +59,17 @@ STATE — budget 600 words.
 - App progress (2026-11-28): Tasks 1, 2, 4 Pass; L-20 shows as "ZOOM
   L-20 Audio"; Task 3 done to B5 (title/auto-start not ticked); Task 5
   at s5. Choppy stream sound: seems fixed (Kevin, 2026-11-28).
-- Computer playback reaches the board on channel 17/18 set to USB 1-2
-  (Kevin, 2026-11-29). Keep 17/18 down while streaming, or OBS
-  monitoring off, to avoid a feedback loop.
+- PC playback reaches the board on ch 17/18 set to USB 1-2 (Kevin,
+  2026-11-29). Keep 17/18 down or OBS monitoring off while streaming
+  (feedback loop).
 - OBS streams via its connected YouTube account, not a stream key
   (Kevin, 2026-11-28).
-- Camera NDI: still black in OBS (Kevin, 2026-11-28); USB picture
-  works. Suspected subnet mismatch, unconfirmed.
+- Camera NDI works in OBS as **UHD CAMERA (NDI HX2)** (Kevin,
+  2026-12-09). Fix: camera re-addressed from fixed 192.168.0.206 to
+  static **192.168.1.250** /24, gw 192.168.1.1 (PC is DHCP on
+  192.168.1.x). Its menu only shows the IP; change it via
+  `http://192.168.1.250`. NDI page left at defaults. Steps in
+  project/session-log.md.
 - Camera framing: pulpit and platform only; congregation never shown
   — decided (Kevin, 2026-12-01: "already decided on"). Protects
   members and children who haven't agreed to be on YouTube.

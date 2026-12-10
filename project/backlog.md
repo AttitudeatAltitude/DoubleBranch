@@ -106,6 +106,6 @@ their phase closes.
   2026-10-19)
 - **Live stream to YouTube** — now underway (Kevin's priority,
   runs ahead of phase): OBS on the board PC, L-20 over USB, iuZee NDI
-  camera bought; sound fixed, NDI not yet. Detail in church/media.md;
+  camera bought; sound and NDI picture working (2026-12-09). Detail in church/media.md;
   D8 closed: camera bought, streaming to start mid-Dec. (Kevin,
   2026-11-15)
