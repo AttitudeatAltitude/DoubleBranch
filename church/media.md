@@ -68,7 +68,7 @@ STATE — budget 600 words.
   2026-12-09). Fix: camera re-addressed from fixed 192.168.0.206 to
   static **192.168.1.250** /24, gw 192.168.1.1 (PC is DHCP on
   192.168.1.x). Its menu only shows the IP; change it via
-  `http://192.168.1.250`. NDI page left at defaults. Steps in
+  `http://192.168.1.250`. Steps in
   project/session-log.md.
 - Camera framing: pulpit and platform only; congregation never shown
   — decided (Kevin, 2026-12-01: "already decided on"). Protects
