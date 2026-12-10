@@ -472,3 +472,5 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - Suggestion: reserve 192.168.1.250 for the camera in the router (or
   confirm it's outside the DHCP range) so no other device is ever
   handed that address. Proposed.
+- Started camera presets (pulpit / platform plan given); Kevin out of
+  time before saving any. Resume next session (next-steps item 5).

@@ -14,8 +14,13 @@ stream runs ahead of phase (Kevin's priority, 2026-11-15).
 3. **Aerial photo**: confirm who took it (believed a church member)
    and that they're OK with it on the site — Kevin, before launch.
 4. **Launch prep**: domain bought?; Google Business Profile started?;
-   live stream ~mid-Dec (NDI picture fixed 2026-12-09; next: mount,
-   framing presets, test stream).
+   live stream ~mid-Dec (NDI picture fixed 2026-12-09).
+5. **Resume here: camera presets** (started 2026-12-09, unfinished).
+   Confirm camera is in its final mount spot first; auto-tracking off;
+   1 = pulpit waist-up, 2 = whole platform stopping before the front
+   pew, 3 optional. Remote button labels unknown: ask Kevin. Fallback:
+   PTZ/preset panel on http://192.168.1.250. Then hide the USB source
+   in OBS and run an unlisted test stream.
 
 Left [TBD] on purpose (Kevin, 2026-12-07): online giving, church
 history, BF&M Articles XVI–XVII.
