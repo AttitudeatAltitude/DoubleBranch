@@ -234,3 +234,7 @@ explicit dated note.
   needs a church admin, who would own it long term (Kevin: "a whole
   nother story", not pursued here). Reopen when an admin exists or
   leadership decides D9.
+- **Domain purchase approved** — leadership approved, per Kevin. Dec 13
+  leadership meeting cancelled; approval given outside it. Closes the
+  "leadership won't fund it" reopen condition of 2026-11-17. Church
+  card not separately stated; assumed per 2026-11-17 plan.

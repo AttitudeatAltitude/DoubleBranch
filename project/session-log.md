@@ -522,3 +522,7 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   renewal, GitHub login), where accounts live (no passwords), common
   updates, privacy list, troubleshooting, hand-on steps. Linked from
   README. Synced tracker board (was stale since Nov 15).
+- Kevin: Dec 13 leadership meeting cancelled; domain purchase approved
+  anyway (decisions-log). Leadership list carries to next meeting
+  (date unknown). Flagged: full-site review now at risk for New Year
+  launch; D6 fallback is sending the preview link a week ahead.

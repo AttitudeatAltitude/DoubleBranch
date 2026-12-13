@@ -32,7 +32,7 @@ charity profile. Fallback until chosen: give in person or by mail.
 - Bylaws typos (no site impact): John 12:35 → 13:35; "Matthew 1
   8:15-20"; "Holy spirit"; "secure it delay" (likely "without delay").
 
-## Logo — leadership, Dec 13 meeting
+## Logo — leadership, next meeting (Dec 13 cancelled)
 Draft logo is on the preview (header, Home, tab icon). Options:
 approve; approve with changes; reject. Also asked: a one-color
 version (all navy, all white). Kevin's handout (Claude Doc "Double

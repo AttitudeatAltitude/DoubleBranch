@@ -48,7 +48,8 @@ their phase closes.
 - [done] Leader photos 72 → 96 px (Kevin agreed) — Claude, 2026-12-01
 - [done] Home "What we believe" tile → About#beliefs (Kevin, 2026-12-01)
 - [doing] Draft logo on site (header mark, Home, tab icon; SVG traced
-  from Kevin's PNG) — leadership reviews Dec 13; then swap files if
+  from Kevin's PNG) — leadership review (Dec 13 meeting cancelled; date
+  unknown); then swap files if
   changed, re-theme to navy/gold and add "Our logo" note on About if
   approved — Kevin / Claude
 - [todo] Fill page copy as church/ facts are confirmed — Claude
@@ -63,8 +64,9 @@ their phase closes.
   leadership
 - [todo] Launch: set `preview: false` in docs/_config.yml after
   leadership approval — Claude
-- [todo] **Buy DoubleBranchBaptist.org**: church card, auto-renew,
-  lock, 2FA, church Gmail — Kevin
+- [todo] **Buy DoubleBranchBaptist.org** (leadership approved
+  2026-12-13, per Kevin): church card, auto-renew, lock, 2FA, church
+  Gmail — Kevin
 - [todo] **Google Business Profile** (Kevin agreed 2026-11-28; start
   now, verification takes days): free, shows in Search and Maps, lets
   us fix Google's misplaced pin. Create under the church Gmail at
