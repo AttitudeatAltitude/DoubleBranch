@@ -71,6 +71,9 @@ their phase closes.
   business.google.com, 18670 Old Highway 112, pin 35.073058,
   -94.588978, service times; verify by Google's chosen method
   (postcard/video). Add website URL at launch — Kevin
+- [todo] Move repo to a church-owned GitHub org before connecting the
+  domain (Pages URL changes; no redirect); second leader as owner;
+  install Claude GitHub app on org — Kevin
 - [todo] Connect domain at launch (steps: session-log 2026-11-17) —
   Kevin / Claude
 - [todo] Link site from Facebook — whoever runs it
@@ -107,7 +110,3 @@ their phase closes.
 - **Live stream to YouTube** — underway ahead of phase (Kevin's
   priority, 2026-11-15); sound and NDI picture working 2026-12-09.
   Detail in church/media.md.
-- **Move repo to a church GitHub organization** before the domain is
-  connected — free; Kevin + a second leader as owners, Kevin can leave
-  later. Pages URL changes, so do it pre-launch; verify the domain
-  under the org. (Claude, 2026-12-13)

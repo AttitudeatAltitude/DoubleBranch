@@ -221,3 +221,11 @@ explicit dated note.
   men's retreat.
 - Why: Kevin's call; the retreat is still being planned.
 - Reopen if: Kevin wants a public mention once the retreat is set.
+
+## 2026-12-13
+- **Site moves off Kevin's personal GitHub to a church-owned account**
+  — Kevin ("I need to at least move it to a church page"). Why: site
+  shouldn't depend on one volunteer's personal account. Form assumed:
+  free GitHub organization, before the domain is connected. Platform
+  (stay on GitHub vs a site builder) not decided. Reopen if the church
+  switches to a hosted builder instead.

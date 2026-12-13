@@ -507,3 +507,9 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
 - Suggestion: added to backlog Proposed (move repo to church org).
   Compressed Live stream Proposed item wording to stay under budget;
   detail is in church/media.md and earlier session-log entries.
+- Kevin decided the repo moves to a church-owned account (decisions-
+  log); backlog item promoted from Proposed to Phase 3. Asked how other
+  churches launch sites: explained most small churches use hosted
+  builders (Squarespace/Wix/WordPress.com or church platforms), not
+  GitHub; trade-off is monthly cost vs. non-technical editing. Prices
+  given as rough ranges from memory, not checked live.
