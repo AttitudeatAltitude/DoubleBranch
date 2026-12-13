@@ -474,3 +474,23 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   handed that address. Proposed.
 - Started camera presets (pulpit / platform plan given); Kevin out of
   time before saving any. Resume next session (next-steps item 5).
+
+## 2026-12-13 — Domain purchase briefing
+- Kevin about to buy DoubleBranchBaptist.org. Briefed: register under
+  a church-held account (church Gmail), registrant = the church, 2FA,
+  second leader with access; auto-renew on church card; free WHOIS
+  privacy; decline hosting/SSL/email/builder upsells (GitHub Pages
+  covers hosting + HTTPS). Registrar options: Porkbun (simplest),
+  Cloudflare (at-cost, but records must be "DNS only"/grey cloud or
+  GitHub's cert fails); avoid registrars whose renewal far exceeds
+  first-year price. Prices not checked live by Claude.
+- Order at connect time: verify domain in GitHub first (TXT), then
+  DNS records + repo custom-domain setting together, never DNS
+  pointing at GitHub with no repo claiming it (takeover risk).
+- Church card approval still outstanding per 2026-11-17 decision; not
+  on the Dec 13 leadership list in next-steps.
+- Suggestion: do the GitHub domain verification the day of purchase,
+  not at launch; 5 min, blocks anyone else claiming the name on
+  GitHub Pages. Proposed.
+- Suggestion: free email forwarding (e.g. info@ → church Gmail) via
+  the registrar once bought. Proposed.
