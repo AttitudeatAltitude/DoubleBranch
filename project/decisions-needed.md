@@ -43,7 +43,9 @@ John 15:5). If approved: site re-themed to navy (#002144) and gold
 
 ## D9 — Who keeps the site up if Kevin can't — leadership (raised 2026-12-13)
 Kevin is the only person able to update the site; nobody else in the
-church has built one before. Site stays online unattended (GitHub
+church has built one before. Interim (Kevin, 2026-12-13): Danny is
+temporary backup; HANDOVER.md written. Long-term owner would be a
+church admin (none yet; separate question). Site stays online unattended (GitHub
 Pages is free; only the ~$12/yr domain must auto-renew), but content
 goes stale. Events already update without code (Google Calendar).
 Options:

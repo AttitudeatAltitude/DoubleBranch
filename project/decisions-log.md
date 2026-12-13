@@ -229,3 +229,8 @@ explicit dated note.
   free GitHub organization, before the domain is connected. Platform
   (stay on GitHub vs a site builder) not decided. Reopen if the church
   switches to a hosted builder instead.
+- **Danny is the temporary backup site maintainer** — Kevin. Why: Kevin
+  is the only one able to update the site. "Temporary": the church
+  needs a church admin, who would own it long term (Kevin: "a whole
+  nother story", not pursued here). Reopen when an admin exists or
+  leadership decides D9.

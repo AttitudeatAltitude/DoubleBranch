@@ -13,6 +13,8 @@ before it goes public.
   events, streaming). Single source of truth for the site.
 - `docs/` — the website itself (GitHub Pages publishes from this
   folder; the name is a GitHub convention).
+- `HANDOVER.md` — how the site stays running and who looks after it.
+  Read this first if you're taking over.
 
 ## Rules of thumb
 

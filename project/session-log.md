@@ -517,3 +517,8 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   built one; unsure it'd be maintained if he left. Raised D9 for
   leadership (continuity: GitHub + backup person vs paid builder; rec.
   GitHub + backup). Suggestion: handover guide, backlog Proposed.
+- Kevin named Danny temporary backup (decisions-log). Wrote
+  HANDOVER.md (root, REFERENCE): what keeps the site alive (domain
+  renewal, GitHub login), where accounts live (no passwords), common
+  updates, privacy list, troubleshooting, hand-on steps. Linked from
+  README. Synced tracker board (was stale since Nov 15).

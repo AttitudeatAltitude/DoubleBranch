@@ -93,8 +93,10 @@ their phase closes.
   Sermons — Kevin / Claude, 2026-11-08
 - [done] Sermons embeds the channel's uploads (newest first); "Watch
   live" links to /live — Claude, 2026-11-08. Kevin to check it plays
-- [todo] Name a second maintainer (editing guide already in
-  `docs/README.md`)
+- [done] Temporary backup maintainer: Danny (Kevin, 2026-12-13);
+  HANDOVER.md written same day. Long term: a church admin, if hired
+- [todo] Add Danny on GitHub (owner once the church org exists);
+  walk him through HANDOVER.md — Kevin
 
 ## Proposed (not yet agreed)
 - **Search-engine "church card" data** — add a hidden block to the
@@ -110,6 +112,3 @@ their phase closes.
 - **Live stream to YouTube** — underway ahead of phase (Kevin's
   priority, 2026-11-15); sound and NDI picture working 2026-12-09.
   Detail in church/media.md.
-- **Handover guide** — one page in docs/README: how to change times,
-  text, photos via GitHub's web editor or a Claude session; who owns
-  domain/org. ~30 min. Pairs with D9. (Claude, 2026-12-13)
