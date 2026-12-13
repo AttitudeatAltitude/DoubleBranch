@@ -494,3 +494,16 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   GitHub Pages. Proposed.
 - Suggestion: free email forwarding (e.g. info@ → church Gmail) via
   the registrar once bought. Proposed.
+
+## 2026-12-13 — Hosting ownership
+- Kevin: site is hosted from his personal GitHub (attitudeataltitude);
+  doesn't want to keep that forever. Explained: transfer the repo to a
+  free GitHub organization owned for the church; history, Pages and
+  settings move with it; Kevin and a second leader as owners, Kevin
+  can leave later (an org needs at least one owner). Pages default URL
+  becomes <org>.github.io/DoubleBranch (no redirect for Pages), so
+  transfer before the domain is connected and the github.io link is
+  shared. Claude GitHub app must be installed on the org afterwards.
+- Suggestion: added to backlog Proposed (move repo to church org).
+  Compressed Live stream Proposed item wording to stay under budget;
+  detail is in church/media.md and earlier session-log entries.

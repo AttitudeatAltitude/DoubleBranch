@@ -104,8 +104,10 @@ their phase closes.
   email or text thread) where ministry leaders send event updates, so
   events.md doesn't depend on Kevin hearing about things. (Claude,
   2026-10-19)
-- **Live stream to YouTube** — now underway (Kevin's priority,
-  runs ahead of phase): OBS on the board PC, L-20 over USB, iuZee NDI
-  camera bought; sound and NDI picture working (2026-12-09). Detail in church/media.md;
-  D8 closed: camera bought, streaming to start mid-Dec. (Kevin,
-  2026-11-15)
+- **Live stream to YouTube** — underway ahead of phase (Kevin's
+  priority, 2026-11-15); sound and NDI picture working 2026-12-09.
+  Detail in church/media.md.
+- **Move repo to a church GitHub organization** before the domain is
+  connected — free; Kevin + a second leader as owners, Kevin can leave
+  later. Pages URL changes, so do it pre-launch; verify the domain
+  under the org. (Claude, 2026-12-13)
