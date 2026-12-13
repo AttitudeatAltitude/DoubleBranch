@@ -28,4 +28,4 @@ history, BF&M Articles XVI–XVII.
 
 Leadership list (Dec 13): logo; full-site walk-through; D3 giving (EIN,
 bank account); giving statements?; full 1963 BF&M copy; bylaws typos;
-CCLI licence held?
+CCLI licence held?; church card for domain; D9 backup site editor.

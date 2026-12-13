@@ -40,3 +40,18 @@ Branch Logo: What It Means", https://claude.ai/artifact/AiWDoHfr3ipnuswETxudHR)
 proposes meanings, led by Christ the Branch / His branches (Jer 23:5,
 John 15:5). If approved: site re-themed to navy (#002144) and gold
 (#cc862d), plus an "Our logo" note on About.
+
+## D9 — Who keeps the site up if Kevin can't — leadership (raised 2026-12-13)
+Kevin is the only person able to update the site; nobody else in the
+church has built one before. Site stays online unattended (GitHub
+Pages is free; only the ~$12/yr domain must auto-renew), but content
+goes stale. Events already update without code (Google Calendar).
+Options:
+- A. Stay on GitHub under a church org + a written how-to; name one
+  backup person (needn't be technical; a session with Claude can
+  walk them through edits). $0/mo.
+- B. Rebuild on a builder (Squarespace/Wix/church platform,
+  ~$15–50/mo, rough, not checked live) that non-technical people
+  edit. Still needs a named editor; lapses offline if payment stops.
+Recommendation: A now; revisit B only if leadership wants several
+editors or no backup can be found.

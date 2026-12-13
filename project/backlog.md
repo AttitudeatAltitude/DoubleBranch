@@ -110,3 +110,6 @@ their phase closes.
 - **Live stream to YouTube** — underway ahead of phase (Kevin's
   priority, 2026-11-15); sound and NDI picture working 2026-12-09.
   Detail in church/media.md.
+- **Handover guide** — one page in docs/README: how to change times,
+  text, photos via GitHub's web editor or a Claude session; who owns
+  domain/org. ~30 min. Pairs with D9. (Claude, 2026-12-13)

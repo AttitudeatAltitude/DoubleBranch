@@ -513,3 +513,7 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   builders (Squarespace/Wix/WordPress.com or church platforms), not
   GitHub; trade-off is monthly cost vs. non-technical editing. Prices
   given as rough ranges from memory, not checked live.
+- Kevin: he is the only one able to update the site; others haven't
+  built one; unsure it'd be maintained if he left. Raised D9 for
+  leadership (continuity: GitHub + backup person vs paid builder; rec.
+  GitHub + backup). Suggestion: handover guide, backlog Proposed.
