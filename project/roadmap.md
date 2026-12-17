@@ -2,7 +2,9 @@
 
 STATE — budget 600 words. Phases, exit criteria, status.
 
-**Current phase: 1 — Content gathering.**
+**Current phase: 3 — Review & launch** (leadership approved the
+whole site as is, 2026-12-17, per Kevin; Phases 1–2 left open items
+as knowing [TBD]s: giving, history, BF&M XVI–XVII).
 
 **Target: public launch around New Year 2027** — leadership agreed
 Nov 8 (per Kevin).
@@ -30,7 +32,7 @@ D3 online giving decided and wired into Give.
 Exit when: all pages built from `church/`, pass the phone visitor test,
 and preview is shareable with leadership.
 
-## Phase 3 — Review & launch — NOT STARTED
+## Phase 3 — Review & launch — IN PROGRESS (from 2026-12-17)
 Leadership reviews the full site; approvals logged; repo visibility and
 preview mode turned off (`preview: false`); DoubleBranchBaptist.org
 connected; Google Business Profile and Facebook page link to the site.

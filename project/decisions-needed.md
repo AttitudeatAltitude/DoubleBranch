@@ -32,15 +32,6 @@ charity profile. Fallback until chosen: give in person or by mail.
 - Bylaws typos (no site impact): John 12:35 → 13:35; "Matthew 1
   8:15-20"; "Holy spirit"; "secure it delay" (likely "without delay").
 
-## Logo — leadership, next meeting (Dec 13 cancelled)
-Draft logo is on the preview (header, Home, tab icon). Options:
-approve; approve with changes; reject. Also asked: a one-color
-version (all navy, all white). Kevin's handout (Claude Doc "Double
-Branch Logo: What It Means", https://claude.ai/artifact/AiWDoHfr3ipnuswETxudHR)
-proposes meanings, led by Christ the Branch / His branches (Jer 23:5,
-John 15:5). If approved: site re-themed to navy (#002144) and gold
-(#cc862d), plus an "Our logo" note on About.
-
 ## D9 — Who keeps the site up if Kevin can't — leadership (raised 2026-12-13)
 Kevin is the only person able to update the site; nobody else in the
 church has built one before. Interim (Kevin, 2026-12-13): Danny is

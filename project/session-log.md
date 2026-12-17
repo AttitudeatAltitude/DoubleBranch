@@ -556,3 +556,12 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   review, logo decision, feedback by Dec 22 so Kevin signs off Dec 23
   under D6; optional second text with giving/EIN, statements, BF&M,
   CCLI, D9. Not yet sent as of drafting.
+
+## 2026-12-17 — Leadership approval
+- Exported logo handout as PDF for Kevin (Claude Doc dates changed from
+  "Dec 13 meeting" to "leadership's review"). Kevin: leadership approved
+  logo and website this morning. Claude started the planned navy/gold
+  re-theme; Kevin stopped it ("approved as is"); reverted, nothing
+  committed. Logged approval + decision; logo removed from
+  decisions-needed. Launch (preview:false + domain connect) now gated
+  only on Kevin choosing the date.

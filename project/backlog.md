@@ -47,11 +47,9 @@ their phase closes.
   Kevin to confirm the calendar is public and shows on a phone
 - [done] Leader photos 72 → 96 px (Kevin agreed) — Claude, 2026-12-01
 - [done] Home "What we believe" tile → About#beliefs (Kevin, 2026-12-01)
-- [doing] Draft logo on site (header mark, Home, tab icon; SVG traced
-  from Kevin's PNG) — leadership review (Dec 13 meeting cancelled; date
-  unknown); then swap files if
-  changed, re-theme to navy/gold and add "Our logo" note on About if
-  approved — Kevin / Claude
+- [done] Logo on site (header mark, Home, tab icon) approved by
+  leadership 2026-12-17, per Kevin. No re-theme, no "Our logo" note:
+  site approved as is
 - [todo] Fill page copy as church/ facts are confirmed — Claude
 - [done] Tracker board for Kevin (private artifact) — Claude,
   2026-10-19; sync steps in project/CLAUDE.md
@@ -61,8 +59,8 @@ their phase closes.
   verified 2026-10-19
 
 ## Phase 3 — Review & launch
-- [todo] Leadership full-site review → approvals-log.md — Kevin →
-  leadership
+- [done] Leadership approved the whole site as is, 2026-12-17, per
+  Kevin (approvals-log)
 - [todo] Launch: set `preview: false` in docs/_config.yml after
   leadership approval — Claude
 - [done] Domain bought, Porkbun — Kevin, 2026-12-16

@@ -135,3 +135,14 @@ that wasn't relayed.
   may be revised later; aerial photo as link-share preview
   (docs/assets/img/share.jpg, og tags in _layouts/default.html).
   Pre-launch, so it merges.
+
+## 2026-12-17 — Logo and whole website
+- Per Kevin, leadership approved this morning: the draft logo (header
+  mark, Home logo, tab icon; docs/assets/img/logo*.svg, mark-white.svg,
+  favicon.svg, apple-touch-icon.png) and the whole website **as is**
+  (all 7 pages, preview at
+  https://doublebranchbaptistchurch.github.io/DoubleBranchWebsite/,
+  commit 43244ae). Leadership had the logo handout PDF and preview link.
+- Condition (Kevin): don't re-theme the site to navy/gold; the planned
+  "Our logo" note on About is not part of the approval. Handout
+  meanings: not stated as approved.

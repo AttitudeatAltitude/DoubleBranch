@@ -238,3 +238,10 @@ explicit dated note.
   leadership meeting cancelled; approval given outside it. Closes the
   "leadership won't fund it" reopen condition of 2026-11-17. Church
   card not separately stated; assumed per 2026-11-17 plan.
+
+## 2026-12-17
+- **Logo approved; site stays in its current colors** — leadership
+  approved, per Kevin. Kevin: "website is approved as is" — supersedes
+  the plan to re-theme to navy/gold and add an "Our logo" note if the
+  logo was approved (decisions-needed, 2026-12-01). Reopen if
+  leadership asks for brand colors or the logo meanings on the site.
