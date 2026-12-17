@@ -64,19 +64,16 @@ their phase closes.
   leadership
 - [todo] Launch: set `preview: false` in docs/_config.yml after
   leadership approval — Claude
-- [done] DoubleBranchBaptist.org bought at Porkbun (leadership
-  approved 2026-12-13) — Kevin, 2026-12-16. Not yet connected
-- [doing] Church GitHub account created by Kevin (2026-12-16); next:
-  org + transfer repo (steps: session-log 2026-12-16)
+- [done] Domain bought, Porkbun — Kevin, 2026-12-16
+- [doing] Church GitHub account made 2026-12-16; next org + transfer
 - [todo] **Google Business Profile** (Kevin agreed 2026-11-28; start
   now, verification takes days): free, shows in Search and Maps, lets
   us fix Google's misplaced pin. Create under the church Gmail at
   business.google.com, 18670 Old Highway 112, pin 35.073058,
   -94.588978, service times; verify by Google's chosen method
   (postcard/video). Add website URL at launch — Kevin
-- [todo] Move repo to a church-owned GitHub org before connecting the
-  domain (Pages URL changes; no redirect); second leader as owner;
-  install Claude GitHub app on org — Kevin
+- [todo] Repo to church org before connecting domain (Pages URL
+  changes); Claude GitHub app on org — Kevin
 - [todo] Connect domain at launch (steps: session-log 2026-11-17) —
   Kevin / Claude
 - [todo] Link site from Facebook — whoever runs it
