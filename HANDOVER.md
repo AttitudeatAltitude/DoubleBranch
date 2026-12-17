@@ -26,7 +26,7 @@ Everything else is keeping the information up to date.
 | What | Where | Who can get in |
 |---|---|---|
 | Church email | doublebranchbaptist@gmail.com | Church leaders hold the login |
-| Website files and hosting | GitHub, the `DoubleBranch` project (moving from Kevin's personal account to a church account before launch) | Kevin; Danny to be added |
+| Website files and hosting | GitHub organization DoubleBranchBaptistChurch, project `DoubleBranchWebsite` | Kevin (owner), church account (owner); Danny to be added |
 | Domain name | Registrar account under the church email (once bought) | Whoever holds the church email |
 | Events | Google Calendar on the church email | Whoever holds the church email |
 | Sermons and live stream | YouTube, @DoubleBranchBaptist, on the church email | Whoever holds the church email |

@@ -538,3 +538,10 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   install Claude GitHub app on the org; Danny as owner. Claude's
   session access is to attitudeataltitude/doublebranch only, so a
   new session (or add_repo) is needed after transfer.
+- Kevin created org DoubleBranchBaptistChurch and transferred the repo,
+  renamed DoubleBranchWebsite; Claude GitHub app installed (session
+  can push). New preview URL
+  https://doublebranchbaptistchurch.github.io/DoubleBranchWebsite/ —
+  Claude can't reach github.io or the Pages API from the session, so
+  Kevin checks it loads. Site links are relative (no code change).
+  Updated backlog, next-steps, HANDOVER.md, tracker links.

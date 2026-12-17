@@ -55,7 +55,8 @@ their phase closes.
 - [todo] Fill page copy as church/ facts are confirmed — Claude
 - [done] Tracker board for Kevin (private artifact) — Claude,
   2026-10-19; sync steps in project/CLAUDE.md
-- [done] Preview link live: https://attitudeataltitude.github.io/DoubleBranch/
+- [done] Preview link live: https://doublebranchbaptistchurch.github.io/DoubleBranchWebsite/
+  (moved 2026-12-16; old URL dead)
   — repo public + Pages from `main` `/docs` (Kevin), first deploy
   verified 2026-10-19
 
@@ -65,15 +66,15 @@ their phase closes.
 - [todo] Launch: set `preview: false` in docs/_config.yml after
   leadership approval — Claude
 - [done] Domain bought, Porkbun — Kevin, 2026-12-16
-- [doing] Church GitHub account made 2026-12-16; next org + transfer
 - [todo] **Google Business Profile** (Kevin agreed 2026-11-28; start
   now, verification takes days): free, shows in Search and Maps, lets
   us fix Google's misplaced pin. Create under the church Gmail at
   business.google.com, 18670 Old Highway 112, pin 35.073058,
   -94.588978, service times; verify by Google's chosen method
   (postcard/video). Add website URL at launch — Kevin
-- [todo] Repo to church org before connecting domain (Pages URL
-  changes); Claude GitHub app on org — Kevin
+- [done] Repo → DoubleBranchBaptistChurch/DoubleBranchWebsite, Claude
+  app installed — Kevin, 2026-12-16. Pages settings unchecked by Claude
+- [todo] Verify domain under the org (TXT at Porkbun) — Kevin / Claude
 - [todo] Connect domain at launch (steps: session-log 2026-11-17) —
   Kevin / Claude
 - [todo] Link site from Facebook — whoever runs it

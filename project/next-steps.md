@@ -6,10 +6,9 @@ OVERWRITE — budget 250 words.
 2027 (~3.5 weeks); Kevin approves content for the team (D6). Live
 stream runs ahead of phase (Kevin's priority, 2026-11-15).
 
-1. **Transfer repo to the church GitHub org** (domain bought at
-   Porkbun 2026-12-16; church GitHub account exists). Then install
-   the Claude GitHub app on the org, update the old preview URL in
-   backlog + tracker, and verify the domain under the org (TXT).
+1. **Check the moved preview**: https://doublebranchbaptistchurch.
+   github.io/DoubleBranchWebsite/ loads with photos (Settings → Pages:
+   main, /docs). Then verify the domain under the org (TXT, Porkbun).
 2. **Leadership review is at risk**: Dec 13 meeting cancelled, launch
    ~2.5 weeks out. Fallback under D6: send leadership the preview
    link now; Kevin signs off after a week. Logo still needs a call.
