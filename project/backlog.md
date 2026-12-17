@@ -64,9 +64,10 @@ their phase closes.
   leadership
 - [todo] Launch: set `preview: false` in docs/_config.yml after
   leadership approval — Claude
-- [todo] **Buy DoubleBranchBaptist.org** (leadership approved
-  2026-12-13, per Kevin): church card, auto-renew, lock, 2FA, church
-  Gmail — Kevin
+- [done] DoubleBranchBaptist.org bought at Porkbun (leadership
+  approved 2026-12-13) — Kevin, 2026-12-16. Not yet connected
+- [doing] Church GitHub account created by Kevin (2026-12-16); next:
+  org + transfer repo (steps: session-log 2026-12-16)
 - [todo] **Google Business Profile** (Kevin agreed 2026-11-28; start
   now, verification takes days): free, shows in Search and Maps, lets
   us fix Google's misplaced pin. Create under the church Gmail at

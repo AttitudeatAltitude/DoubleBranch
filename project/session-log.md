@@ -526,3 +526,15 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   anyway (decisions-log). Leadership list carries to next meeting
   (date unknown). Flagged: full-site review now at risk for New Year
   launch; D6 fallback is sending the preview link a week ahead.
+
+## 2026-12-16 — Domain bought; church GitHub account
+- Kevin bought DoubleBranchBaptist.org at Porkbun (registration only,
+  no hosting). Kevin created a GitHub account for the church.
+- Transfer steps given: if the church account is a user account (it
+  has its own login), create a free organization from it; add
+  Kevin's account as owner; from Kevin's account, repo Settings →
+  General → Danger Zone → Transfer ownership → the org. Then: check
+  Settings → Pages (main, /docs) and the new <org>.github.io URL;
+  install Claude GitHub app on the org; Danny as owner. Claude's
+  session access is to attitudeataltitude/doublebranch only, so a
+  new session (or add_repo) is needed after transfer.
