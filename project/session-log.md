@@ -550,3 +550,5 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   _github-pages-challenge-doublebranchbaptistchurch at Porkbun; keep
   the record permanently; don't use Porkbun's GitHub quick-connect or
   touch the parking records until launch).
+- Kevin: doublebranchbaptist.org shows Verified under the org. Domain
+  now waits only on launch connect steps.

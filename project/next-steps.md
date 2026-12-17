@@ -6,8 +6,11 @@ OVERWRITE — budget 250 words.
 2027 (~3.5 weeks); Kevin approves content for the team (D6). Live
 stream runs ahead of phase (Kevin's priority, 2026-11-15).
 
-1. **Verify domain under the org** (preview at new URL loads,
-   2026-12-16): org Settings → Pages → Add a domain; TXT at Porkbun.
+1. **Domain ready** (bought, verified under org 2026-12-16). At
+   launch: A/AAAA/www records at Porkbun replace parking records, repo
+   Settings → Pages custom domain, Enforce HTTPS (session-log
+   2026-11-17). Old repo/preview links may linger in the Claude Doc
+   editing guide and weekly check-in task.
 2. **Leadership review is at risk**: Dec 13 meeting cancelled, launch
    ~2.5 weeks out. Fallback under D6: send leadership the preview
    link now; Kevin signs off after a week. Logo still needs a call.

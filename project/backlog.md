@@ -74,7 +74,8 @@ their phase closes.
   (postcard/video). Add website URL at launch — Kevin
 - [done] Repo → DoubleBranchBaptistChurch/DoubleBranchWebsite, Claude
   app installed — Kevin, 2026-12-16. Pages settings unchecked by Claude
-- [todo] Verify domain under the org (TXT at Porkbun) — Kevin / Claude
+- [done] Domain verified under the org (TXT kept permanently) — Kevin,
+  2026-12-16
 - [todo] Connect domain at launch (steps: session-log 2026-11-17) —
   Kevin / Claude
 - [todo] Link site from Facebook — whoever runs it
