@@ -552,3 +552,7 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   touch the parking records until launch).
 - Kevin: doublebranchbaptist.org shows Verified under the org. Domain
   now waits only on launch connect steps.
+- Drafted leadership text for Kevin (in chat): preview link + About
+  review, logo decision, feedback by Dec 22 so Kevin signs off Dec 23
+  under D6; optional second text with giving/EIN, statements, BF&M,
+  CCLI, D9. Not yet sent as of drafting.
