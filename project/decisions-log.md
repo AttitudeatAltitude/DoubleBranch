@@ -245,3 +245,6 @@ explicit dated note.
   the plan to re-theme to navy/gold and add an "Our logo" note if the
   logo was approved (decisions-needed, 2026-12-01). Reopen if
   leadership asks for brand colors or the logo meanings on the site.
+- **Launch now; announce to the congregation Sunday Jan 3, 2027** —
+  Kevin. Domain connect started 2026-12-17 so DNS/HTTPS settle before
+  the announcement. Reopen: none expected.

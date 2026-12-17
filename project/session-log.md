@@ -565,3 +565,11 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   committed. Logged approval + decision; logo removed from
   decisions-needed. Launch (preview:false + domain connect) now gated
   only on Kevin choosing the date.
+- Kevin: start launch now; share with congregation first Sunday of
+  2027 (Jan 3). Gave connect steps: Porkbun delete parking ALIAS @ and
+  CNAME * (pixie.porkbun.com), keep TXT; add A @ ×4, AAAA @ ×4, CNAME
+  www → doublebranchbaptistchurch.github.io; repo Settings → Pages →
+  custom domain doublebranchbaptist.org (GitHub commits docs/CNAME to
+  main); Enforce HTTPS when cert issues. Layout uses relative paths, so
+  the move from /DoubleBranchWebsite/ to the domain root needs no code
+  change. preview:false flip: asked Kevin (rec: once HTTPS works).

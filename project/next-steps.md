@@ -6,11 +6,11 @@ OVERWRITE — budget 250 words.
 2026-12-17; launch target New Year 2027 (~2 weeks). Live stream runs
 ahead of phase.
 
-1. **Launch** — leadership approved logo + whole site as is
-   (2026-12-17). Kevin picks the date (target New Year). Then: set
-   `preview: false`; Porkbun A/AAAA/www records replace parking;
-   repo Settings → Pages custom domain; Enforce HTTPS (session-log
-   2026-11-17); GBP + Facebook link to the site.
+1. **Launch in progress** (from 2026-12-17; congregation told Sun
+   Jan 3, 2027). Kevin: Porkbun records + Pages custom domain (steps
+   session-log 2026-12-17), Enforce HTTPS. Claude: `preview: false`
+   when Kevin says; pull main first (GitHub commits docs/CNAME). Then
+   GBP + Facebook links.
 2. Old repo/preview links may linger in the Claude Doc editing guide
    and the weekly check-in task.
 3. **Add Danny** to the DoubleBranchBaptistChurch org as owner.
