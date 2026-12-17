@@ -545,3 +545,8 @@ APPEND-ONLY LOG. Dated: work done, suggestions made, phase retros.
   Claude can't reach github.io or the Pages API from the session, so
   Kevin checks it loads. Site links are relative (no code change).
   Updated backlog, next-steps, HANDOVER.md, tracker links.
+- Kevin: new preview URL loads. Gave org domain-verification steps
+  (org Settings → Pages → Add a domain → TXT
+  _github-pages-challenge-doublebranchbaptistchurch at Porkbun; keep
+  the record permanently; don't use Porkbun's GitHub quick-connect or
+  touch the parking records until launch).
